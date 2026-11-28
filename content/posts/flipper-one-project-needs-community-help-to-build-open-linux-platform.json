@@ -12,7 +12,13 @@
       "Analyze how this Cybersecurity shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor News Era for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "Flipper Devices is seeking community assistance for Flipper One.",
+      "This project aims to create an open Linux platform for connected devices.",
+      "Flipper Devices also makes the Flipper Zero pentesting tool."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://www.bleepingcomputer.com/news/hardware/flipper-one-project-needs-community-help-to-build-open-linux-platform/",
   "author": "Bill Toulas"

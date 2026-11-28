@@ -12,7 +12,13 @@
       "Analyze how this Tech shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor News Era for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "Blue Origin received clearance to launch its New Glenn rocket.",
+      "This follows an engine failure last month that resulted in the loss of an AST SpaceMobile satellite.",
+      "The company confirmed the engine failure but provided few details."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://techcrunch.com/2026/05/22/blue-origin-cleared-to-fly-new-glenn-mega-rocket-after-april-mishap/",
   "author": "Sean O'Kane"

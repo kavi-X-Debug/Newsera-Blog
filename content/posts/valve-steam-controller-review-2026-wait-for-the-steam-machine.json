@@ -12,7 +12,12 @@
       "Analyze how this Sports News shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor News Era for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "The Valve Steam Controller's full potential is not yet realized.",
+      "Its performance is currently limited without the Steam Machine."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://www.wired.com/review/valve-steam-controller-2026/",
   "author": "Matt Kamen"

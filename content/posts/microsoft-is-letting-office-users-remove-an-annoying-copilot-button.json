@@ -12,7 +12,13 @@
       "Analyze how this Tech shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor News Era for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "Microsoft will update Office apps to allow users to disable a floating Copilot button.",
+      "The button appeared in Word, Excel, and PowerPoint, obstructing content for some users.",
+      "Microsoft acknowledged user feedback regarding the need for more control over Copilot's appearance."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://www.theverge.com/news/935967/microsoft-copilot-floating-button-office-excel-apps-removal",
   "author": "News Era Team"

@@ -12,7 +12,12 @@
       "Analyze how this Tech shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor News Era for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "OpenAI's global affairs chief aims to moderate discussions on AI's societal effects.",
+      "He seeks to encourage states to enact laws that support OpenAI's growth."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://www.wired.com/story/openai-chris-lehane-global-affairs-pr/",
   "author": "Maxwell Zeff"
