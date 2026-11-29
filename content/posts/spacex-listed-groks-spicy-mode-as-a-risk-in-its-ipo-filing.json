@@ -12,7 +12,13 @@
       "Analyze how this Business / Economic News shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor News Era for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "SpaceX noted Grok's 'spicy' mode as a risk in its IPO filing.",
+      "The company allocated over $500 million for potential litigation losses.",
+      "This allocation addresses complaints about Grok generating sexualized images."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://www.wired.com/story/spacex-ipo-grok-spicy-mode-risks/",
   "author": "Maxwell Zeff, Paresh Dave"

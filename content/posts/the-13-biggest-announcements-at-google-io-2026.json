@@ -12,7 +12,13 @@
       "Analyze how this Tech shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor News Era for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "Google's I/O 2026 keynote included many AI-related announcements.",
+      "New Gemini 3.5 AI models were announced, including Gemini 3.5 Flash and Gemini 3.5 Pro.",
+      "Updates were also provided for Search, Gmail, and Project Aura smart glasses."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://www.theverge.com/tech/933415/google-io-2026-biggest-announcements-ai-gemini",
   "author": "News Era Team"

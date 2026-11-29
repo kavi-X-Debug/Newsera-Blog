@@ -12,7 +12,13 @@
       "Analyze how this Tech shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor News Era for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "Google DeepMind is integrating Street View with Project Genie.",
+      "This creates immersive world simulations for robotics, gaming, and travel.",
+      "Users can explore environments, weather changes, and rare scenarios."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://techcrunch.com/2026/05/19/googles-genie-world-model-can-now-simulate-real-streets-with-street-view/",
   "author": "Rebecca Bellan"

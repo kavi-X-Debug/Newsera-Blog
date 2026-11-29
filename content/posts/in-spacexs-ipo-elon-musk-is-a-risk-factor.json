@@ -12,7 +12,13 @@
       "Analyze how this Tech shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor News Era for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "SpaceX's IPO filing shows how Elon Musk's companies interact and overlap.",
+      "The document mentions Tesla, xAI, X, The Boring Company, and Neuralink.",
+      "The filing details the network of Musk's companies."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://www.theverge.com/science/935102/spacex-ipo-elon-musk-tesla-cybertruck-xai-risk-factor",
   "author": "News Era Team"

@@ -12,7 +12,13 @@
       "Analyze how this Tech shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor News Era for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "Gemini will use Volvo's external cameras to interpret parking signs.",
+      "Google and Volvo announced this feature at the I/O conference.",
+      "The AI assistant will access cameras in the upcoming EX60 SUV."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://www.theverge.com/transportation/933556/google-io-gemini-volvo-ex60-camera-ai-parking",
   "author": "News Era Team"

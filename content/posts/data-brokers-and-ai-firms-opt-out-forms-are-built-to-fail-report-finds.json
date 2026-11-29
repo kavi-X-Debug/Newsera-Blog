@@ -12,7 +12,13 @@
       "Analyze how this Tech shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor News Era for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "A new report indicates that some data collectors use manipulative design.",
+      "These designs may confuse users while their data is being collected.",
+      "AI companies, defense firms, and dating apps are among those named."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://www.wired.com/story/data-brokers-and-ai-firms-opt-out-forms-are-built-to-fail-report-finds/",
   "author": "Dell Cameron"

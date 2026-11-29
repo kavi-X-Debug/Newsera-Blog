@@ -12,7 +12,12 @@
       "Analyze how this Tech shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor News Era for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "Election officials are preparing for the possibility of federal agents at polling places.",
+      "State and local officials are considering scenarios, including potential arrests."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://www.wired.com/story/election-officials-are-getting-ready-for-ice-to-show-up-midterms/",
   "author": "David Gilbert"

@@ -12,7 +12,13 @@
       "Analyze how this Tech shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor News Era for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "Samsung Electronics workers are preparing for an 18-day strike.",
+      "This action follows failed bonus payment negotiations between the company and its union.",
+      "The strike will affect Samsung's domestic chipmaking plants, raising concerns about memory chip production."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://www.theverge.com/tech/934432/samsung-electronics-strike-memory-chip-supply",
   "author": "News Era Team"

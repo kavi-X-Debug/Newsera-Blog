@@ -12,7 +12,13 @@
       "Analyze how this Tech shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor News Era for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "Google announced details about Wear OS 7, the next major update for its smartwatch platform.",
+      "Wear OS 7 will include iPhone-style Live Updates for tracking deliveries and sports scores.",
+      "The update will also introduce \"Wear Widgets\" to the platform."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://www.theverge.com/tech/934323/google-wear-os-7-smartwatch-battery-life-wear-widgets-io-2026",
   "author": "News Era Team"
