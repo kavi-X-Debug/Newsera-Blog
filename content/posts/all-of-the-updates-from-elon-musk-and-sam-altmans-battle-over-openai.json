@@ -12,7 +12,13 @@
       "Analyze how this Tech shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor News Era for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "A trial involving Sam Altman and Elon Musk concerned the future of OpenAI and ChatGPT.",
+      "Musk sued OpenAI, alleging it abandoned its mission for profit.",
+      "The jury dismissed all charges due to the statute of limitations."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://www.theverge.com/tech/917225/sam-altman-elon-musk-openai-lawsuit",
   "author": "News Era Team"

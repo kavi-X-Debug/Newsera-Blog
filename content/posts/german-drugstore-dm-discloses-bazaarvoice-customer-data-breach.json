@@ -1,0 +1,25 @@
+{
+  "title": "German drugstore dm discloses Bazaarvoice customer data breach",
+  "slug": "german-drugstore-dm-discloses-bazaarvoice-customer-data-breach",
+  "date": "2026-11-30T20:18:59.000Z",
+  "description": "German drugstore retailer dm informed customers that their personal information were exposed in a data breach at Bazaarvoice, a third-party service it uses to c",
+  "category": "Cybersecurity",
+  "image": "https://www.bleepstatic.com/content/hl-images/2026/11/30/dm.jpg",
+  "content": {
+    "summary": "German drugstore retailer dm informed customers that their personal information were exposed in a data breach at Bazaarvoice, a third-party service it uses to collect and manage product reviews. [...]...",
+    "impact": "The implications of this cybersecurity update are significant for digital infrastructure in Tier-1 nations. Experts suggest that such developments could influence both consumer behavior and enterprise-level security protocols in the US, UK, CA, and AU markets.",
+    "takeaways": [
+      "Analyze how this Cybersecurity shift affects your current digital setup.",
+      "Stay proactive by implementing recommended security patches or software updates.",
+      "Monitor News Era for further developments on this story."
+    ],
+    "keyPoints": [
+      "German drugstore dm announced a customer data breach.",
+      "The breach occurred at Bazaarvoice, a third-party service.",
+      "Bazaarvoice is used by dm to manage product reviews."
+    ],
+    "keyPointsBy": "gemini"
+  },
+  "link": "https://www.bleepingcomputer.com/news/security/german-drugstore-dm-discloses-bazaarvoice-customer-data-breach/",
+  "author": "Bill Toulas"
+}

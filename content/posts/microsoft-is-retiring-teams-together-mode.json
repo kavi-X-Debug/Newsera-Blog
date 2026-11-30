@@ -12,7 +12,13 @@
       "Analyze how this Tech shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor News Era for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "Microsoft is discontinuing Teams' Together Mode.",
+      "This feature, launched during the pandemic, used AI to place meeting participants in a shared virtual space.",
+      "The company is retiring it to simplify the Teams experience."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://www.theverge.com/tech/932215/microsoft-teams-together-mode",
   "author": "News Era Team"

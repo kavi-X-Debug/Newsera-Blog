@@ -12,7 +12,13 @@
       "Analyze how this Tech shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor News Era for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "Google's annual developer conference has begun.",
+      "The keynote presentation will be livestreamed on Google's YouTube channel and the Google I/O site.",
+      "Updates to Gemini, Search, and other AI-integrated products are anticipated."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://www.theverge.com/tech/932939/google-io-2026-how-to-watch",
   "author": "News Era Team"

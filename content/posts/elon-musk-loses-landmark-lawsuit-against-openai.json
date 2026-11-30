@@ -12,7 +12,13 @@
       "Analyze how this Tech shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor News Era for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "A panel returned a verdict in favor of OpenAI.",
+      "The judge adopted this decision.",
+      "Elon Musk lost a lawsuit against OpenAI."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://www.wired.com/story/musk-v-altman-jury-verdict/",
   "author": "Paresh Dave, Maxwell Zeff"
