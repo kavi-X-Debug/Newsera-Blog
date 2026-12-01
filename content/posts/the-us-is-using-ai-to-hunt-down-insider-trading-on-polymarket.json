@@ -12,7 +12,12 @@
       "Analyze how this Tech shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor News Era for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "The CFTC is using AI to identify illegal activities on Polymarket.",
+      "CFTC chairman Michael Selig discussed the agency's methods for monitoring prediction markets."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://www.wired.com/story/polymarket-insider-trading-cftc-michael-selig-interview/",
   "author": "Kate Knibbs"

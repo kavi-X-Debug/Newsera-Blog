@@ -12,7 +12,13 @@
       "Analyze how this Cybersecurity shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor News Era for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "An underground ecosystem provides criminals with tools to unlock iPhones.",
+      "These tools enable phishing attacks against contacts.",
+      "Criminals use these methods to access bank accounts and other personal information."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://www.wired.com/story/your-iphone-gets-stolen-then-the-hacking-begins/",
   "author": "Matt Burgess"

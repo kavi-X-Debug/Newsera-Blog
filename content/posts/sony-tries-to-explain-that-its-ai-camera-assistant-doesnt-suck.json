@@ -12,7 +12,13 @@
       "Analyze how this Tech shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor News Era for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "Sony is clarifying how its AI Camera Assistant works after receiving negative attention.",
+      "The company states the feature does not edit photos but offers suggestions based on lighting, depth, and subject.",
+      "It provides four options for adjusting exposure, color, and background blur."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://www.theverge.com/tech/932133/sony-xperia-1-xiii-ai-camera-assistant",
   "author": "News Era Team"

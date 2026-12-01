@@ -12,7 +12,13 @@
       "Analyze how this Tech shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor News Era for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "Microsoft Edge's Copilot AI chatbot now gathers information from all open tabs.",
+      "Users can ask Copilot questions, compare products, or summarize articles across their tabs.",
+      "Microsoft is retiring Copilot Mode, which had similar information-gathering capabilities."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://www.theverge.com/tech/930188/microsoft-edge-copilot-ai-tabs",
   "author": "News Era Team"

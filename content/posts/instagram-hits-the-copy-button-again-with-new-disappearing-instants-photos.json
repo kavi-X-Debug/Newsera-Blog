@@ -12,7 +12,11 @@
       "Analyze how this Tech shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor News Era for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "Instagram introduced a new photo-sharing format called \"Instants.\" These ephemeral photos cannot be edited and are shared with close friends or followers. Instants are available globally within the Instagram app's inbox and as a separate app in testing."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://www.theverge.com/tech/929958/instagram-instants-photos-disappearing-app",
   "author": "News Era Team"

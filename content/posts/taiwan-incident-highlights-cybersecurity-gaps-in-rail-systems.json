@@ -12,7 +12,13 @@
       "Analyze how this Science & Technology News shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor News Era for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "A Taiwanese student used software-defined radio technology.",
+      "This experiment caused three bullet trains to shut down for almost an hour.",
+      "The incident prompted an anti-terrorism response."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://www.darkreading.com/ics-ot-security/taiwan-incident-highlights-cybersecurity-gaps",
   "author": "Robert Lemos"

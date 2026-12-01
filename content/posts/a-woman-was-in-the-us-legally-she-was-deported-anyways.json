@@ -12,7 +12,12 @@
       "Analyze how this Tech shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor News Era for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "A woman was deported to Mexico despite being in the U.S. legally.",
+      "She was applying for her green card when she was arrested."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://www.wired.com/story/a-woman-was-in-the-us-legally-she-was-deported-anyways/",
   "author": "Vittoria Elliott"
