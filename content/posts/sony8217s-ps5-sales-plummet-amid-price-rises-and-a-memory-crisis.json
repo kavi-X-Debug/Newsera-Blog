@@ -12,7 +12,13 @@
       "Analyze how this Tech shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor News Era for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "Sony sold 1.5 million PS5 consoles in its recent fourth fiscal quarter, representing a 46 percent drop year-over-year.",
+      "The sales decline followed two price increases for the console over the past year.",
+      "Sony attributed the price hikes to economic pressures and an ongoing memory crisis, and forecasts a six percent drop in annual gaming revenue."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://www.theverge.com/news/926609/sonys-ps5-sales-plummet-memory-costs-price-hikes",
   "author": "News Era Team"

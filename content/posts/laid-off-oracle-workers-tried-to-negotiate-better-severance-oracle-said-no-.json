@@ -12,7 +12,12 @@
       "Analyze how this Tech shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor News Era for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "Laid-off Oracle workers attempted to negotiate improved severance packages, but the company refused.",
+      "Certain employees discovered they were ineligible for WARN Act protections, including a two-month notice, due to their remote worker classification."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://techcrunch.com/2026/05/08/laid-off-oracle-workers-tried-to-negotiate-better-severance-oracle-said-no/",
   "author": "Julie Bort"

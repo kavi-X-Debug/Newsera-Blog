@@ -12,7 +12,12 @@
       "Analyze how this Sports News shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor News Era for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "Microsoft recently released a new video offering a closer look at a consistent Xbox user interface designed for handhelds, consoles, and cloud gaming.",
+      "During the Game Developers Conference keynote, Xbox VP Jason Ronald noted that players previously experienced fragmentation and a lack of consistency across devices."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://www.theverge.com/news/926170/new-xbox-ui-dashboard-console-handheld-cloud",
   "author": "News Era Team"

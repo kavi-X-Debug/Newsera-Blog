@@ -12,7 +12,13 @@
       "Analyze how this Tech shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor News Era for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "Sony revealed a new Xperia flagship phone that features a redesigned exterior.",
+      "The device replaces the traditional vertical camera layout with a raised square camera block.",
+      "The new model also includes an upgraded telephoto lens and an artificial intelligence camera assistant."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://www.theverge.com/tech/927928/sony-xperia-viii-release-date-price-specs",
   "author": "News Era Team"

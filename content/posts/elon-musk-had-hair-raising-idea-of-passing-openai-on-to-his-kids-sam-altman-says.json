@@ -12,7 +12,12 @@
       "Analyze how this Tech shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor News Era for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "OpenAI CEO Sam Altman stated during questioning by Elon Musk's lawyers that Musk was obsessed with controlling the company.",
+      "Musk reportedly had the idea of passing OpenAI on to his children."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://www.wired.com/story/sam-altman-testifies-musk-v-altman-trial/",
   "author": "Maxwell Zeff, Paresh Dave"

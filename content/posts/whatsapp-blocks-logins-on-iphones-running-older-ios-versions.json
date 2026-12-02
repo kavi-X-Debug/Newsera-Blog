@@ -1,0 +1,24 @@
+{
+  "title": "WhatsApp blocks logins on iPhones running older iOS versions",
+  "slug": "whatsapp-blocks-logins-on-iphones-running-older-ios-versions",
+  "date": "2026-12-02T13:05:42.000Z",
+  "description": "WhatsApp is logging out all users on outdated iPhones to protect them from malware attacks that could compromise their devices [...]",
+  "category": "Cybersecurity",
+  "image": "https://www.bleepstatic.com/content/hl-images/2026/12/02/WhatsApp_green.jpg",
+  "content": {
+    "summary": "WhatsApp is logging out all users on outdated iPhones to protect them from malware attacks that could compromise their devices [...]...",
+    "impact": "The implications of this cybersecurity update are significant for digital infrastructure in Tier-1 nations. Experts suggest that such developments could influence both consumer behavior and enterprise-level security protocols in the US, UK, CA, and AU markets.",
+    "takeaways": [
+      "Analyze how this Cybersecurity shift affects your current digital setup.",
+      "Stay proactive by implementing recommended security patches or software updates.",
+      "Monitor News Era for further developments on this story."
+    ],
+    "keyPoints": [
+      "WhatsApp is logging out users on older iPhones to safeguard them from potential malware attacks.",
+      "The messaging platform is blocking logins on outdated iOS versions to prevent device compromises."
+    ],
+    "keyPointsBy": "gemini"
+  },
+  "link": "https://www.bleepingcomputer.com/news/security/whatsapp-blocks-logins-on-iphones-running-older-ios-versions/",
+  "author": "Sergiu Gatlan"
+}

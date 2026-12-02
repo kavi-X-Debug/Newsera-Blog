@@ -12,7 +12,11 @@
       "Analyze how this Tech shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor News Era for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "Ikea has released its full 2026 PS Collection featuring various home and workstation items."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://www.wired.com/story/ikea-2026-ps-collection/",
   "author": "Jeremy White"

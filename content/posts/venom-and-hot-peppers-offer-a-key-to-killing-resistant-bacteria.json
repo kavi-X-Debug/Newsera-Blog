@@ -12,7 +12,12 @@
       "Analyze how this Science & Technology News shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor News Era for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "Scientists created three new antibiotics using scorpion venom and habanero peppers.",
+      "These treatments aim to fight tuberculosis and other drug-resistant pathogens."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://www.wired.com/story/mexican-science-transforms-scorpion-venom-and-habanero-chile-into-antibiotics-against-resistant-bacteria/",
   "author": "Fernanda González"

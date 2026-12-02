@@ -12,7 +12,11 @@
       "Analyze how this Tech shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor News Era for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "The article recommends traveling with cheap wired headphones in case wireless ones run out of power."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://www.wired.com/story/cheap-wired-headphones-rave/",
   "author": "Adrienne So"

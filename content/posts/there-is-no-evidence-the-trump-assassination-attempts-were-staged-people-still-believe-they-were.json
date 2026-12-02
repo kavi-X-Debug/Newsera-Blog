@@ -12,7 +12,11 @@
       "Analyze how this Tech shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor News Era for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "Some individuals on both the political left and right hold the baseless belief that the recent assassination attempts against Donald Trump were staged."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://www.wired.com/story/there-is-no-evidence-the-trump-assassination-attempts-were-staged-people-still-believe-they-were/",
   "author": "David Gilbert"

@@ -12,7 +12,11 @@
       "Analyze how this Tech shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor News Era for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "Former OpenAI chief scientist Ilya Sutskever defended his actions regarding the ouster of Sam Altman during a recent testimony."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://www.wired.com/story/ilya-sutskever-testifies-musk-v-altman-trial/",
   "author": "Paresh Dave, Maxwell Zeff"

@@ -12,7 +12,13 @@
       "Analyze how this Tech shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor News Era for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "Microsoft plans to hide the MSN news feed by default within the Windows 11 widgets feature.",
+      "The company aims to make the widgets experience less distracting through new default settings.",
+      "Microsoft is also testing the removal of the panel opening automatically on taskbar hover."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://www.theverge.com/news/923884/microsoft-hide-msn-feed-windows-widgets",
   "author": "News Era Team"

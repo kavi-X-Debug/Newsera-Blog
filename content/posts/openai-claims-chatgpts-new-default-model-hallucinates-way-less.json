@@ -12,7 +12,12 @@
       "Analyze how this Tech shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor News Era for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "OpenAI states that its new GPT-5.5 Instant model for ChatGPT significantly reduces hallucinations.",
+      "Internal evaluations show the updated model produced over fifty percent fewer hallucinated claims on high-stakes prompts compared to the previous version."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://www.theverge.com/ai-artificial-intelligence/924225/openai-chatgpt-default-model-gpt-5-5-instant",
   "author": "News Era Team"

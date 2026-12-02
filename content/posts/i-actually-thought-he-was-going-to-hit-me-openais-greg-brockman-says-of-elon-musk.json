@@ -12,7 +12,11 @@
       "Analyze how this Tech shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor News Era for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "OpenAI president Greg Brockman concluded his testimony on Tuesday by describing a tense 2017 meeting with Elon Musk and subsequent board removal efforts."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://www.wired.com/story/greg-brockman-testifies-elon-musk-fight-trial/",
   "author": "Paresh Dave, Maxwell Zeff"

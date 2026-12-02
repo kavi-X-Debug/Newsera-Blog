@@ -12,7 +12,12 @@
       "Analyze how this Tech shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor News Era for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "Valve recently imported approximately fifty tons of game consoles into the United States over a two-day period, according to import records.",
+      "This activity suggests a potential upcoming launch, though officials have not confirmed whether the shipments contain a new Steam Machine or more Steam Decks."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://www.theverge.com/news/923461/valve-steam-machine-frame-deck-import-records-may-2026",
   "author": "News Era Team"
