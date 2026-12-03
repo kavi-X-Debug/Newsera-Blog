@@ -12,7 +12,11 @@
       "Analyze how this Business / Economic News shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor News Era for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "Ask.com is shutting down its search operations according to its owner, IAC."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://techcrunch.com/2026/05/02/farewell-jeeves-ask-com-shuts-down/",
   "author": "Anthony Ha"

@@ -12,7 +12,11 @@
       "Analyze how this Political News shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor News Era for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "During jury selection for Elon Musk's lawsuit regarding OpenAI, several prospective jurors expressed unfavorable opinions about Musk."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://www.wired.com/story/some-musk-v-altman-jurors-dont-like-elon-musk/",
   "author": "Maxwell Zeff, Paresh Dave"

@@ -12,7 +12,12 @@
       "Analyze how this Science & Technology News shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor News Era for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "A recent study reveals how coffee changes the microbiome, lowers inflammation, and affects mood.",
+      "The research indicates that even decaffeinated coffee offers health benefits."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://www.wired.com/story/science-has-found-even-more-ways-coffee-is-good-for-you/",
   "author": "Javier Carbajal"

@@ -12,7 +12,12 @@
       "Analyze how this Tech shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor News Era for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "A researcher discovered that highly sensitive personal information belonging to a European celebrity was publicly accessible.",
+      "The exposed data appeared to have been gathered through the use of spyware."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://www.wired.com/story/exposed-data-illustrates-the-nightmare-scenario-for-a-stalkerware-victim/",
   "author": "Matt Burgess, Lily Hay Newman"

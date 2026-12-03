@@ -12,7 +12,13 @@
       "Analyze how this Cybersecurity shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor News Era for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "A severe security bug known as Copy Fail affects nearly all Linux distributions released since 2017.",
+      "Discovered with the help of AI scanning, the vulnerability allows any user to gain administrator privileges.",
+      "Security firm Theori noted that a Python script can exploit the flaw across vulnerable systems without requiring version checks or recompilation."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://www.theverge.com/tech/922243/linux-cve-2026-3141-copy-fail-exploit",
   "author": "News Era Team"

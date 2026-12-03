@@ -1,0 +1,24 @@
+{
+  "title": "LinkedIn still has a ton of AI posts",
+  "slug": "linkedin-still-has-a-ton-of-ai-posts",
+  "date": "2026-12-03T17:30:05.000Z",
+  "description": "The AI content detection company GPTZero says its results show the percentage of LinkedIn posts it detected as written entirely with AI jumped from about 30 per",
+  "category": "Tech",
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STKS533_AI_AGENTS_HACKING_D_54a015.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+  "content": {
+    "summary": "The AI content detection company GPTZero says its results show the percentage of LinkedIn posts it detected as written entirely with AI jumped from about 30 percent in March to 42 percent in July, reports Bloomberg. That's despite a policy announced in May to limit the visibility of AI slop posts, comments, and responses on its platform, which it defines as \"low-effort, AI-generated content that may sound polished on the surface but lacks any real unique perspective or substance.\" If you're not sure whether that includes the latest career advice you've seen on the platform, here's LinkedIn's description of AI-assisted vs. AI slop: LinkedI … Read the full story at The Verge....",
+    "impact": "The implications of this tech update are significant for digital infrastructure in Tier-1 nations. Experts suggest that such developments could influence both consumer behavior and enterprise-level security protocols in the US, UK, CA, and AU markets.",
+    "takeaways": [
+      "Analyze how this Tech shift affects your current digital setup.",
+      "Stay proactive by implementing recommended security patches or software updates.",
+      "Monitor News Era for further developments on this story."
+    ],
+    "keyPoints": [
+      "Data from GPTZero reveals that AI-generated LinkedIn posts increased from thirty percent in March to forty-two percent in July.",
+      "This growth occurred despite LinkedIn announcing a policy in May intended to reduce the visibility of low-effort artificial intelligence content."
+    ],
+    "keyPointsBy": "gemini"
+  },
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1049640/linkedin-ai-generated-posts-increase",
+  "author": "News Era Team"
+}

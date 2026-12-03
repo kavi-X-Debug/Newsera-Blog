@@ -12,7 +12,12 @@
       "Analyze how this Sports News shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor News Era for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "Player unions from major professional sports leagues are asking the Commodity Futures Trading Commission to ban bets on player underperformance and injuries on prediction market platforms.",
+      "The unions state that these regulations are necessary to protect athletes and their families from harassment and abusive behavior."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://www.theverge.com/entertainment/922244/nba-nfl-mlb-prediction-market-unders-bets",
   "author": "News Era Team"

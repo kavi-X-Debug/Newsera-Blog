@@ -12,7 +12,11 @@
       "Analyze how this Tech shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor News Era for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "OpenAI instructed its coding agent Codex to avoid mentioning creatures like goblins and raccoons unless strictly necessary."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://www.wired.com/story/openai-really-wants-codex-to-shut-up-about-goblins/",
   "author": "Will Knight"

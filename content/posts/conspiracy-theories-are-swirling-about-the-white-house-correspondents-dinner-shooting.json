@@ -12,7 +12,13 @@
       "Analyze how this Cybersecurity shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor News Era for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "Gunshots disrupted the White House Correspondents' Dinner, causing chaos among attendees though no one was injured.",
+      "A suspect was taken into custody following the incident.",
+      "Unfounded conspiracy theories quickly spread online suggesting the event was staged, reflecting prior skepticism about assassination attempts involving Donald Trump."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://www.theverge.com/news/919244/whcd-shooting-trump-social-media-conspiracy-theories",
   "author": "News Era Team"

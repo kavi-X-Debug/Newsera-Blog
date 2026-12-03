@@ -12,7 +12,11 @@
       "Analyze how this Tech shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor News Era for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "Court messages show that Shivon Zilis acted as an intermediary between Elon Musk and OpenAI."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://www.wired.com/story/model-behavior-why-everything-in-musk-v-altman-leads-back-to-shivon-zelis/",
   "author": "Maxwell Zeff, Paresh Dave"

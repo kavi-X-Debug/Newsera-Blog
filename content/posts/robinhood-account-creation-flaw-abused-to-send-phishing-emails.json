@@ -12,7 +12,12 @@
       "Analyze how this Cybersecurity shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor News Era for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "Threat actors exploited a vulnerability in the account creation process of online trading platform Robinhood.",
+      "Attackers injected phishing messages into legitimate emails to trick users into believing their accounts faced suspicious activity."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://www.bleepingcomputer.com/news/security/robinhood-account-creation-flaw-abused-to-send-phishing-emails/",
   "author": "Lawrence Abrams"

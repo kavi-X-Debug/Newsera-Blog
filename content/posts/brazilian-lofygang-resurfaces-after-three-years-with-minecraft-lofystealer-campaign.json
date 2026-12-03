@@ -12,7 +12,12 @@
       "Analyze how this Cybersecurity shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor News Era for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "The Brazilian cybercrime group LofyGang has returned after three years with a new campaign aimed at Minecraft players.",
+      "The attack uses a stealer named LofyStealer, also called GrabBot, which is hidden inside a fake Minecraft hack named Slinky."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://thehackernews.com/2026/04/brazilian-lofygang-resurfaces-after.html",
   "author": "info@thehackernews.com (The Hacker News)"

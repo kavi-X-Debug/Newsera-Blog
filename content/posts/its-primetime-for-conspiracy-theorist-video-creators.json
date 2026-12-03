@@ -12,7 +12,12 @@
       "Analyze how this Tech shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor News Era for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "Following a shooting incident at the White House Correspondents Dinner, numerous conspiracy theory videos claim the event was a false flag operation.",
+      "The rapid spread of these unfounded claims highlights how reaction video culture currently shapes social media."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://www.theverge.com/streaming/919291/white-house-correspondents-dinner-conspiracy-videos-false-flag",
   "author": "News Era Team"

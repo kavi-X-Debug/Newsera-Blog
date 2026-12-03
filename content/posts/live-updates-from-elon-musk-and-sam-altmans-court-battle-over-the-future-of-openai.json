@@ -12,7 +12,12 @@
       "Analyze how this Tech shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor News Era for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "Elon Musk and Sam Altman faced off in a trial regarding a lawsuit filed by Musk against OpenAI.",
+      "Musk claimed that the cofounders abandoned their original mission for profit, while OpenAI called the lawsuit a jealous bid to derail a competitor."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://www.theverge.com/tech/917225/sam-altman-elon-musk-openai-lawsuit",
   "author": "News Era Team"

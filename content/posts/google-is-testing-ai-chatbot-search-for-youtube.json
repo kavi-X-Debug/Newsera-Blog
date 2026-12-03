@@ -12,7 +12,12 @@
       "Analyze how this Tech shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor News Era for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "Google is testing a conversational AI search feature for YouTube that allows eligible users to query the platform using natural language prompts.",
+      "The experimental search option integrates longform videos, Shorts, and text into conversational results for US adult Premium subscribers."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://www.theverge.com/streaming/919441/google-ask-youtube-ai-chatbot-search",
   "author": "News Era Team"

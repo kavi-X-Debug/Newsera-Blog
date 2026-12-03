@@ -12,7 +12,12 @@
       "Analyze how this Tech shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor News Era for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "The Chinese government caused the cancellation of the world's largest digital rights conference.",
+      "Zambian officials demanded that organizers exclude Taiwanese participants for the event to proceed."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://www.wired.com/story/the-chinese-government-pressured-zambia-to-cancel-the-worlds-largest-digital-rights-conference/",
   "author": "Vittoria Elliott, Zeyi Yang"

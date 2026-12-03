@@ -12,7 +12,12 @@
       "Analyze how this Tech shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor News Era for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "Despite facing United States restrictions on advanced technology, SenseTime has launched a new image model focused on fast performance.",
+      "The artificial intelligence firm designed the open-source model to operate specifically on domestic Chinese processors."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://www.wired.com/story/chinese-ai-giant-sensetime-is-running-its-new-model-on-chinese-chips/",
   "author": "Zeyi Yang"

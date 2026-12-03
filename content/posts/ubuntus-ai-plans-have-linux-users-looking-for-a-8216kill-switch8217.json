@@ -12,7 +12,12 @@
       "Analyze how this Tech shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor News Era for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "Canonical announced plans to integrate artificial intelligence features into the Ubuntu operating system.",
+      "The upcoming changes have prompted some users to request a kill switch or consider switching to alternative Linux distributions."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://www.theverge.com/tech/920723/linux-ubuntu-ai-features-ai-kill-switch",
   "author": "News Era Team"

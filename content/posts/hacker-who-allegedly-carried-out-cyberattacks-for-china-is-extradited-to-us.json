@@ -12,7 +12,13 @@
       "Analyze how this Cybersecurity shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor News Era for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "A hacker accused of working for a Chinese government group has been extradited to the United States.",
+      "Xu Zewei allegedly participated in cyberattacks that breached thousands of American organizations.",
+      "The group is accused of stealing research related to COVID-19."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://techcrunch.com/2026/04/27/hacker-who-allegedly-carried-out-cyberattacks-for-china-is-extradited-to-u-s/",
   "author": "Lorenzo Franceschi-Bicchierai"
