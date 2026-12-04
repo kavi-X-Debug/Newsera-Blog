@@ -12,7 +12,13 @@
       "Analyze how this Tech shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor News Era for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "Apple announced that Tim Cook will transition from his CEO role to become the company's executive chairman.",
+      "In his new position, Cook will continue managing political relationships and engaging with global policymakers.",
+      "Cook previously navigated complex political terrain for Apple, balancing interests in China with United States policymakers."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://www.theverge.com/policy/915422/tim-cook-apple-chairman-trump-policy",
   "author": "News Era Team"

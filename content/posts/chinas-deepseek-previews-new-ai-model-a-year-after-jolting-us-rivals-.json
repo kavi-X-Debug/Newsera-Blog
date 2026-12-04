@@ -12,7 +12,12 @@
       "Analyze how this Tech shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor News Era for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "Chinese artificial intelligence company DeepSeek previewed its next-generation V4 model on Friday.",
+      "The open-source system features significant coding improvements and is compatible with domestic Huawei technology."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://www.theverge.com/ai-artificial-intelligence/918035/deepseek-preview-v4-ai-model",
   "author": "News Era Team"

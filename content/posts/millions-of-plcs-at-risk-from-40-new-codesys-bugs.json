@@ -1,0 +1,24 @@
+{
+  "title": "Millions of PLCs At Risk From 40 New CODESYS Bugs",
+  "slug": "millions-of-plcs-at-risk-from-40-new-codesys-bugs",
+  "date": "2026-12-04T20:39:25.000Z",
+  "description": "Vulnerabilities in programmable logic controllers (PLCs) could expose safety-critical machinery to attacks, and patching isn't a simple solution.",
+  "category": "Cybersecurity",
+  "image": null,
+  "content": {
+    "summary": "Vulnerabilities in programmable logic controllers (PLCs) could expose safety-critical machinery to attacks, and patching isn't a simple solution....",
+    "impact": "The implications of this cybersecurity update are significant for digital infrastructure in Tier-1 nations. Experts suggest that such developments could influence both consumer behavior and enterprise-level security protocols in the US, UK, CA, and AU markets.",
+    "takeaways": [
+      "Analyze how this Cybersecurity shift affects your current digital setup.",
+      "Stay proactive by implementing recommended security patches or software updates.",
+      "Monitor News Era for further developments on this story."
+    ],
+    "keyPoints": [
+      "Vulnerabilities found in programmable logic controllers might expose safety-critical machinery to attacks.",
+      "Applying patches to address these security flaws is not a simple solution."
+    ],
+    "keyPointsBy": "gemini"
+  },
+  "link": "https://www.darkreading.com/ics-ot-security/millions-plcs-risk-40-codesys-bugs",
+  "author": "Nate Nelson"
+}

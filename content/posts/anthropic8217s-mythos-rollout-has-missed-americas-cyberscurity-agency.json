@@ -12,7 +12,12 @@
       "Analyze how this Cybersecurity shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor News Era for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "Several United States federal agencies are adopting Anthropic's new cybersecurity model, Mythos Preview, to detect vulnerabilities.",
+      "However, the Cybersecurity and Infrastructure Security Agency reportedly lacks access to the tool."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://www.theverge.com/policy/916758/anthropic-mythos-preview-cisa-left-out",
   "author": "News Era Team"

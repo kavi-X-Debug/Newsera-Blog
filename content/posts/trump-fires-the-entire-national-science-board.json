@@ -12,7 +12,12 @@
       "Analyze how this Science & Technology News shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor News Era for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "Reports indicate that the Trump administration has dismissed the entire National Science Board.",
+      "The board provides guidance to the president and Congress regarding the National Science Foundation."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://www.theverge.com/science/918769/trump-fires-the-entire-national-science-board",
   "author": "News Era Team"

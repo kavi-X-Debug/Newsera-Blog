@@ -12,7 +12,13 @@
       "Analyze how this Tech shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor News Era for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "Carol Guzy won the 2026 World Press Photo of the year award for a photograph titled Separated by ICE.",
+      "The winning image depicts children holding onto their father following an immigration hearing.",
+      "Entries in the prestigious photojournalism competition must follow strict rules regarding artificial intelligence tools."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://www.theverge.com/gadgets/918016/prestigious-photo-contest-answers-what-is-a-photo",
   "author": "News Era Team"

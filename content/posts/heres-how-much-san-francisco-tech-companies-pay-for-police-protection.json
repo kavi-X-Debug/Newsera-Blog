@@ -12,7 +12,11 @@
       "Analyze how this Cybersecurity shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor News Era for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "Recent security incidents involving tech executives and offices have brought corporate protection spending under renewed scrutiny."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://www.wired.com/story/heres-how-much-san-francisco-tech-companies-are-paying-for-police-protection/",
   "author": "Paresh Dave"

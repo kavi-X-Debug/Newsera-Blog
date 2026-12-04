@@ -12,7 +12,11 @@
       "Analyze how this Science & Technology News shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor News Era for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "Paterna Biosciences announced it figured out the instructions to convert sperm-making stem cells into mature sperm and used them to create embryos."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://www.wired.com/story/startup-says-it-grew-human-sperm-in-a-lab-and-used-it-to-make-embryos/",
   "author": "Emily Mullin"

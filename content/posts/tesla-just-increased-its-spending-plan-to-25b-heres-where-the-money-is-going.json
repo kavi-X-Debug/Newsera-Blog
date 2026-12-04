@@ -12,7 +12,12 @@
       "Analyze how this Tech shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor News Era for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "Tesla increased its spending plan to $25 billion, resulting in a higher capital expenditure for 2026.",
+      "The chief financial officer stated that the company will experience negative free cash flow for the remainder of the year due to this spending."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://techcrunch.com/2026/04/22/tesla-just-increased-its-capex-to-25b-heres-where-the-money-is-going/",
   "author": "Kirsten Korosec"

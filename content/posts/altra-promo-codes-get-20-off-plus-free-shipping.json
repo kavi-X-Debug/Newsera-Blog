@@ -12,7 +12,11 @@
       "Analyze how this Sports News shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor News Era for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "This text is a promotional shopping list detailing discounts and shipping offers for Altra Running shoes."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://www.wired.com/story/altra-promo-code/",
   "author": "Adrienne So"

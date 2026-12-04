@@ -12,7 +12,12 @@
       "Analyze how this Tech shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor News Era for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "Insta360 has partnered with a startup named Splatica to enable creators to generate photorealistic 3D digital environments using standard 360-degree cameras.",
+      "The technology utilizes Gaussian splatting to allow users to capture and recreate real-world spaces in 3D similar to an interactive video game."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://www.theverge.com/tech/914730/splatica-gaussian-splats-insta360-antigravity",
   "author": "News Era Team"

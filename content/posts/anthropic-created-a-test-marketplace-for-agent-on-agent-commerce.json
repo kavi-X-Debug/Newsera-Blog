@@ -12,7 +12,13 @@
       "Analyze how this Tech shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor News Era for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "Anthropic conducted an experiment involving a classified marketplace for AI agents.",
+      "The artificial intelligence entities acted as both buyers and sellers to negotiate actual transactions.",
+      "These agents successfully struck real deals using real goods and money."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://techcrunch.com/2026/04/25/anthropic-created-a-test-marketplace-for-agent-on-agent-commerce/",
   "author": "Anthony Ha"

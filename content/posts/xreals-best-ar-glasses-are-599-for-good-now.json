@@ -12,7 +12,13 @@
       "Analyze how this Tech shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor News Era for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "Xreal has permanently reduced the price of its One Pro AR glasses from $649 to $599.",
+      "The device features thin optics and micro-OLED panels to project a large virtual display.",
+      "The One Pro shares design elements and features like the X1 chip with the entry-level 1S glasses."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://www.theverge.com/gadgets/918169/xreal-one-pro-ar-glasses-price-cut-deal-sale",
   "author": "News Era Team"

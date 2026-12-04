@@ -12,7 +12,12 @@
       "Analyze how this Political News shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor News Era for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "A California engineer and indie game developer is suspected of firing shots at the White House Correspondents' Dinner.",
+      "The annual event was attended by the president, government officials, and high-profile media figures."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://www.wired.com/story/california-engineer-identified-in-suspected-shooting-at-white-house-correspondents-dinner/",
   "author": "Caroline Haskins, Andrew Couts"

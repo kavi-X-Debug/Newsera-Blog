@@ -12,7 +12,12 @@
       "Analyze how this Tech shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor News Era for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "A recent podcast episode explores how Apple transformed under Tim Cook since 2011.",
+      "The discussion also covers future challenges for incoming CEO John Ternus."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://techcrunch.com/2026/04/26/what-tim-cook-built/",
   "author": "Anthony Ha"

@@ -12,7 +12,13 @@
       "Analyze how this Tech shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor News Era for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "High costs have previously hindered electric vehicle adoption for many buyers.",
+      "A growing number of expiring leases will introduce a large wave of used electric vehicles to the market.",
+      "This anticipated influx of pre-owned vehicles is expected to significantly lower prices and increase accessibility."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://www.theverge.com/tech/918765/an-influx-of-used-evs-could-drive-down-prices",
   "author": "News Era Team"

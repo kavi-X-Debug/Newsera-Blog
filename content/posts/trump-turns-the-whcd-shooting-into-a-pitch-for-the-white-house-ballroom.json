@@ -12,7 +12,12 @@
       "Analyze how this Cybersecurity shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor News Era for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "President Donald Trump used an armed attack at the White House Correspondents Dinner to promote his White House ballroom project.",
+      "During a press conference following the evacuation, Trump argued that the hotel hosting the event lacked proper security."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://www.theverge.com/policy/918843/trump-whcd-attack-white-house-ballroom",
   "author": "News Era Team"

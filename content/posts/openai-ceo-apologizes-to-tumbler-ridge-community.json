@@ -12,7 +12,12 @@
       "Analyze how this Tech shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor News Era for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "OpenAI CEO Sam Altman issued an apology to the residents of Tumbler Ridge, Canada.",
+      "He stated he is deeply sorry that his company did not notify law enforcement about the suspect in a recent mass shooting."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://techcrunch.com/2026/04/25/openai-ceo-apologizes-to-tumbler-ridge-community/",
   "author": "Anthony Ha"

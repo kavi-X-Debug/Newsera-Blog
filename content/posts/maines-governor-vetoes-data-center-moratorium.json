@@ -12,7 +12,12 @@
       "Analyze how this Tech shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor News Era for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "The governor of Maine vetoed a bill that proposed a statewide moratorium on new data centers.",
+      "The legislation, L.D. 307, would have created the first statewide pause on data centers in the country until November 1, 2027."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://techcrunch.com/2026/04/25/maines-governor-vetoes-data-center-moratorium/",
   "author": "Anthony Ha"

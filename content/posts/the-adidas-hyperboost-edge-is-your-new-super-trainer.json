@@ -12,7 +12,11 @@
       "Analyze how this Tech shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor News Era for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "This article provides a shopping list of new running shoes and discusses how racing technology is used in daily trainers."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://www.wired.com/story/adidas-hyperboost-edge-super-trainer/",
   "author": "Kieran Alger"

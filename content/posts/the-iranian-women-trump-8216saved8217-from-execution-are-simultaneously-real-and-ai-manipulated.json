@@ -12,7 +12,11 @@
       "Analyze how this Tech shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor News Era for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "President Donald Trump stated he secured the release of eight Iranian women facing execution for protests, but the portraits he shared online were accused of being artificial intelligence-generated."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://www.theverge.com/policy/917180/trump-iran-ai-women-bita-hemmati",
   "author": "News Era Team"

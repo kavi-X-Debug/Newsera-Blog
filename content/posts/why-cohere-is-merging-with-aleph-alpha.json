@@ -12,7 +12,12 @@
       "Analyze how this Tech shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor News Era for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "Canadian artificial intelligence startup Cohere is acquiring Germany-based Aleph Alpha with backing from the Schwarz Group.",
+      "The companies aim to provide a sovereign alternative for corporate clients in a market dominated by American firms."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://techcrunch.com/2026/04/25/why-cohere-is-merging-with-aleph-alpha/",
   "author": "Anna Heim"

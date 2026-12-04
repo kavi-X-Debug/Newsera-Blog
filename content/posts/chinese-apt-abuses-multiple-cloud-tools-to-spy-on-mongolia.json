@@ -12,7 +12,12 @@
       "Analyze how this Tech shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor News Era for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "A Chinese advanced persistent threat group utilized several cloud tools to conduct espionage against Mongolia.",
+      "The malicious actor leveraged Microsoft Outlook, Slack, Discord, and file.io to support command and control operations."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://www.darkreading.com/cyberattacks-data-breaches/chinese-apt-abuses-cloud-tools-spy-mongolia",
   "author": "Nate Nelson"
