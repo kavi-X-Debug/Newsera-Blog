@@ -12,7 +12,13 @@
       "Analyze how this Tech shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor News Era for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "YouTube mobile app users can now share videos from a specific timestamp.",
+      "This update removes the ability to create new clips.",
+      "Users can still watch previously created clips, but custom descriptions and end times are no longer available for shared content."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://www.theverge.com/streaming/913611/youtube-mobile-app-share-at-timestamp-clips",
   "author": "News Era Team"

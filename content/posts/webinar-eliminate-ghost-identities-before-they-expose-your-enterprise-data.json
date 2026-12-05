@@ -12,7 +12,12 @@
       "Analyze how this Cybersecurity shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor News Era for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "Compromised service accounts and forgotten API keys caused 68 percent of cloud breaches in 2024.",
+      "Unmanaged non-human identities outnumber employees by up to fifty to one within organizations."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://thehackernews.com/2026/04/webinar-find-and-eliminate-orphaned-non.html",
   "author": "info@thehackernews.com (The Hacker News)"

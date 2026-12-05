@@ -12,7 +12,12 @@
       "Analyze how this Tech shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor News Era for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "Anthropic's growing presence is causing some OpenAI investors to reconsider their positions.",
+      "A shared investor noted that OpenAI's valuation requires a massive future IPO value, making Anthropic seem like a more affordable option."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://techcrunch.com/2026/04/14/anthropics-rise-is-giving-some-openai-investors-second-thoughts/",
   "author": "Connie Loizos"

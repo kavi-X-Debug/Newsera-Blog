@@ -12,7 +12,13 @@
       "Analyze how this Cybersecurity shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor News Era for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "Daniel Moreno-Gama faces federal charges after allegedly traveling to California to kill OpenAI CEO Sam Altman.",
+      "He was arrested in April following an incident where he threw a Molotov cocktail at Altman's home.",
+      "Prosecutors stated he also tried to break into OpenAI headquarters with a chair while threatening to burn it down."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://www.theverge.com/ai-artificial-intelligence/911423/openai-sam-altman-attack",
   "author": "News Era Team"

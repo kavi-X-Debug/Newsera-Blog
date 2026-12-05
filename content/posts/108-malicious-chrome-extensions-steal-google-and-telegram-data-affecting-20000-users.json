@@ -12,7 +12,11 @@
       "Analyze how this Cybersecurity shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor News Era for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "Researchers found 108 malicious Google Chrome extensions communicating with a shared command and control infrastructure. These extensions collected user data and enabled browser level abuse by injecting ads and arbitrary JavaScript code. The campaign affected approximately 20,000 users."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://thehackernews.com/2026/04/108-malicious-chrome-extensions-steal.html",
   "author": "info@thehackernews.com (The Hacker News)"

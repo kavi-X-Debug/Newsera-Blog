@@ -1,0 +1,24 @@
+{
+  "title": "Chamberlain is giving itself a permanent license to your data and may use it to train AI",
+  "slug": "chamberlain-is-giving-itself-a-permanent-license-to-your-data-and-may-use-it-to-train-ai",
+  "date": "2026-12-04T23:32:35.000Z",
+  "description": "Chamberlain Group, the company behind the vast majority of garage door openers in the United States through its LiftMaster, MyQ, and Chamberlain brands, seems t",
+  "category": "Tech",
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/ItemImage-104217-fj3v3ps8b7gpc59cxvgkqzk9.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+  "content": {
+    "summary": "Chamberlain Group, the company behind the vast majority of garage door openers in the United States through its LiftMaster, MyQ, and Chamberlain brands, seems to be giving itself the right to reach into your home and do anything it likes with what it sees. On January 6th, 2027, it's overhauling its Terms of Service to seemingly give itself full, unfettered, permanent access to any data - including video - that its MyQ smart home devices touch. What's more, the document suggests that Chamberlain will begin using your video to train AI, and that it will launch a new feature that \"uses AI and machine learning to attempt to recognize patterns … Read the full story at The Verge....",
+    "impact": "The implications of this tech update are significant for digital infrastructure in Tier-1 nations. Experts suggest that such developments could influence both consumer behavior and enterprise-level security protocols in the US, UK, CA, and AU markets.",
+    "takeaways": [
+      "Analyze how this Tech shift affects your current digital setup.",
+      "Stay proactive by implementing recommended security patches or software updates.",
+      "Monitor News Era for further developments on this story."
+    ],
+    "keyPoints": [
+      "Chamberlain Group is updating its terms of service to gain permanent access to data collected by its smart home devices.",
+      "The updated agreement indicates the company may use customer video data to train artificial intelligence models."
+    ],
+    "keyPointsBy": "gemini"
+  },
+  "link": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license",
+  "author": "News Era Team"
+}

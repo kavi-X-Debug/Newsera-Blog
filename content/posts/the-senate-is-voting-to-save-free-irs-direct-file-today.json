@@ -12,7 +12,12 @@
       "Analyze how this Political News shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor News Era for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "The Senate is voting on a bill to restore the free IRS Direct File tax service.",
+      "Senator Elizabeth Warren is seeking unanimous consent to pass the Direct File Act."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://www.theverge.com/policy/912490/irs-direct-file-senate-vote",
   "author": "News Era Team"

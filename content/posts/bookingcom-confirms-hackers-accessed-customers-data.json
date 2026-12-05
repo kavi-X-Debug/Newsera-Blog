@@ -12,7 +12,12 @@
       "Analyze how this Cybersecurity shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor News Era for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "Booking.com confirmed a security incident that resulted in hackers accessing customer data.",
+      "The compromised information potentially includes names, email addresses, physical addresses, and phone numbers."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://techcrunch.com/2026/04/13/booking-com-confirms-hackers-accessed-customers-data/",
   "author": "Lorenzo Franceschi-Bicchierai"

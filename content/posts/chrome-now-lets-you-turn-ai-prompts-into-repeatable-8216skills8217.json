@@ -12,7 +12,12 @@
       "Analyze how this Tech shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor News Era for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "Google is introducing a new workflow feature in the Chrome desktop browser called Skills.",
+      "The feature lets users save favorite Gemini AI prompts and reuse them across selected webpage tabs with a single click."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://www.theverge.com/tech/911658/google-chrome-gemini-ai-skills-availability-launch",
   "author": "News Era Team"

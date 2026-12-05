@@ -12,7 +12,12 @@
       "Analyze how this Science & Technology News shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor News Era for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "Recent polls show that public skepticism toward autonomous vehicles and a lack of trust in driverless technology remain consistently high over the years.",
+      "Despite robotaxis operating in roughly a dozen cities and companies securing customers, many individuals still avoid riding in cars without human drivers."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://www.theverge.com/transportation/912357/robotaxi-poll-ev-intelligence-report-waymo-tesla",
   "author": "News Era Team"

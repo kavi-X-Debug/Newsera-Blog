@@ -12,7 +12,12 @@
       "Analyze how this Science & Technology News shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor News Era for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "Two United States citizens received prison sentences for assisting North Korean IT workers in posing as local residents.",
+      "The scheme allowed foreign workers to secure employment at numerous American companies, including various Fortune 500 organizations."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://www.bleepingcomputer.com/news/security/us-nationals-behind-north-korean-it-worker-laptop-farm-sent-to-prison/",
   "author": "Sergiu Gatlan"

@@ -12,7 +12,12 @@
       "Analyze how this Cybersecurity shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor News Era for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "Microsoft released software updates to address a record number of security flaws across its product portfolio.",
+      "The updates include patches for a SharePoint zero-day vulnerability that has been actively exploited in the wild."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://thehackernews.com/2026/04/microsoft-issues-patches-for-sharepoint.html",
   "author": "info@thehackernews.com (The Hacker News)"

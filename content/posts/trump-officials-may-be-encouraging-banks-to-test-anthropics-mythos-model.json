@@ -12,7 +12,12 @@
       "Analyze how this Tech shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor News Era for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "Reports indicate that Trump officials could be encouraging banks to test the Mythos model developed by Anthropic.",
+      "This development is unexpected because the Department of Defense previously classified Anthropic as a supply-chain risk."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://techcrunch.com/2026/04/12/trump-officials-may-be-encouraging-banks-to-test-anthropics-mythos-model/",
   "author": "Anthony Ha"

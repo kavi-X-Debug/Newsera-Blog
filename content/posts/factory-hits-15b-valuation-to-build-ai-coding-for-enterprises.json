@@ -12,7 +12,12 @@
       "Analyze how this Tech shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor News Era for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "Factory reached a valuation of 1.5 billion dollars to develop artificial intelligence coding tools for enterprises.",
+      "The startup, which is three years old, secured 150 million dollars in a funding round led by Khosla Ventures."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://techcrunch.com/2026/04/16/factory-hits-1-5b-valuation-to-build-ai-coding-for-enterprises/",
   "author": "Marina Temkin"

@@ -12,7 +12,12 @@
       "Analyze how this Business / Economic News shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor News Era for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "OpenAI chief revenue officer Denise Dresser sent an internal memo to employees detailing the company strategic direction and enterprise growth.",
+      "The document stresses the need to build a defensive moat to prevent users from switching to competing AI models."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://www.theverge.com/ai-artificial-intelligence/911118/openai-memo-cro-ai-competition-anthropic",
   "author": "News Era Team"

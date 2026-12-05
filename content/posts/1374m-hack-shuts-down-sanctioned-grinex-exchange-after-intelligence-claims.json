@@ -12,7 +12,12 @@
       "Analyze how this Cybersecurity shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor News Era for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "The sanctioned cryptocurrency exchange Grinex has suspended its operations following a major cyber attack.",
+      "The platform blamed Western intelligence agencies for the incident, which resulted in the theft of millions."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://thehackernews.com/2026/04/1374m-hack-shuts-down-sanctioned-grinex.html",
   "author": "info@thehackernews.com (The Hacker News)"

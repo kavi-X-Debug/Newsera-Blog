@@ -12,7 +12,12 @@
       "Analyze how this Cybersecurity shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor News Era for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "Microsoft plans to invest ten billion dollars in Japan to enhance artificial intelligence adoption and cybersecurity.",
+      "The agreement also focuses on worker training and developing sovereign artificial intelligence data centers."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://www.darkreading.com/cloud-security/microsoft-bets-10-billion-to-boost-japan-s-ai-cybersecurity",
   "author": "Robert Lemos"

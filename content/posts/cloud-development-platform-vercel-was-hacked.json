@@ -12,7 +12,13 @@
       "Analyze how this Cybersecurity shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor News Era for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "Development platform Vercel confirmed a security incident after hackers compromised a third-party AI tool and stole data.",
+      "An individual claiming association with ShinyHunters published employee information online and attempted to sell stolen data.",
+      "Vercel stated the breach affected a limited subset of its customers."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://www.theverge.com/tech/914723/vercel-hacked",
   "author": "News Era Team"

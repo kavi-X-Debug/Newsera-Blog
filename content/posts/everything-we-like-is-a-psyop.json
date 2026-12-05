@@ -12,7 +12,11 @@
       "Analyze how this Business / Economic News shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor News Era for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "An opinion piece explores how algorithmic feeds on platforms like TikTok influence modern culture and marketing."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://techcrunch.com/2026/04/16/everything-we-like-is-a-psyop/",
   "author": "Amanda Silberling"

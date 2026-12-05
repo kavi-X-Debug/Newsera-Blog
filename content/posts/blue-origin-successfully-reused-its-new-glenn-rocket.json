@@ -12,7 +12,13 @@
       "Analyze how this Tech shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor News Era for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "Blue Origin successfully launched and landed the first stage booster of its New Glenn rocket for the second time.",
+      "The mission also carried AST SpaceMobile's BlueBird 7 satellite into orbit.",
+      "The satellite was delivered to a lower orbit than intended, making it functionally useless."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://www.theverge.com/science/914729/blue-origin-successfully-reused-its-new-glenn-rocket",
   "author": "News Era Team"

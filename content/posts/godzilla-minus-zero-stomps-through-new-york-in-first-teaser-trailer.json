@@ -12,7 +12,12 @@
       "Analyze how this Tech shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor News Era for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "A teaser trailer has been released for the upcoming kaiju film Godzilla Minus Zero.",
+      "The new movie is set in 1949 and follows the Shikishima family facing a new calamity in New York."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://www.theverge.com/entertainment/912025/godzilla-minus-zero-teaser-trailer",
   "author": "News Era Team"
