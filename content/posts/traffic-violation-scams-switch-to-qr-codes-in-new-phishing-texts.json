@@ -12,7 +12,13 @@
       "Analyze how this Cybersecurity shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor News Era for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "Fraudsters are using fake traffic violation text messages to target victims across the United States.",
+      "The fraudulent messages direct individuals to scan a QR code leading to a phishing website.",
+      "This scheme aims to steal personal and financial information by demanding a small fee."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://www.bleepingcomputer.com/news/security/traffic-violation-scams-switch-to-qr-codes-in-new-phishing-texts/",
   "author": "Lawrence Abrams"

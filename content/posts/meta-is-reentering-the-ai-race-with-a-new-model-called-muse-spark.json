@@ -12,7 +12,12 @@
       "Analyze how this Tech shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor News Era for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "Meta Superintelligence Labs introduced its first new AI model, Muse Spark, following significant investments by the company.",
+      "The model currently powers the Meta AI app and website in the US and will expand to various Meta platforms and international markets soon."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://www.theverge.com/tech/908769/meta-muse-spark-ai-model-launch-rollout",
   "author": "News Era Team"

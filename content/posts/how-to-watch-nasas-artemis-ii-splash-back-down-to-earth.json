@@ -12,7 +12,11 @@
       "Analyze how this Science & Technology News shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor News Era for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "This article provides instructions on how to watch the return landing of the crew from NASA's Artemis II mission in the Pacific Ocean."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://techcrunch.com/2026/04/10/how-to-watch-nasa-artemis-ii-landing/",
   "author": "Amanda Silberling, Graham Starr"

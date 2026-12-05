@@ -12,7 +12,12 @@
       "Analyze how this Tech shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor News Era for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "Julia Liuson, the head of Microsoft's developer division, is stepping down after 34 years with the company.",
+      "She will remain in her current role until the end of June before transitioning to an advisory position."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://www.theverge.com/tech/908793/microsoft-devdiv-julia-liuson-resignation",
   "author": "News Era Team"

@@ -12,7 +12,12 @@
       "Analyze how this Tech shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor News Era for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "Amazon emailed customers to announce the end of service for Kindle devices older than the 2012 edition.",
+      "These older Kindle devices will no longer be able to access the Kindle Store."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://www.wired.com/story/amazon-pulls-support-for-perfectly-fine-older-kindles/",
   "author": "Boone Ashworth"

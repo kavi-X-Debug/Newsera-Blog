@@ -12,7 +12,13 @@
       "Analyze how this Tech shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor News Era for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "Amazon will stop supporting older Kindle e-readers and Kindle Fire devices released in 2012 and earlier.",
+      "Starting May 20th, 2026, users of these older devices will no longer be able to purchase, borrow, or download new content through the Kindle Store.",
+      "Previously downloaded books will remain readable, and users can still access their accounts using newer devices or the web and mobile apps."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://www.theverge.com/tech/908302/amazon-ending-support-kindle-fire-tablet-e-reader-pre-2012-older",
   "author": "News Era Team"

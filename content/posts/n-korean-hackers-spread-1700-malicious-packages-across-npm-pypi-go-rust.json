@@ -12,7 +12,12 @@
       "Analyze how this Cybersecurity shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor News Era for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "North Korean hackers linked to the Contagious Interview campaign published numerous malicious packages across multiple software ecosystems.",
+      "The malicious packages were disguised as legitimate developer tools to function secretly as malware loaders."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://thehackernews.com/2026/04/n-korean-hackers-spread-1700-malicious.html",
   "author": "info@thehackernews.com (The Hacker News)"

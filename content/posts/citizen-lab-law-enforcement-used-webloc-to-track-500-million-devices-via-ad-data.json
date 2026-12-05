@@ -12,7 +12,12 @@
       "Analyze how this Science & Technology News shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor News Era for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "Law enforcement agencies and domestic intelligence groups have utilized an advertising-based geolocation surveillance tool known as Webloc.",
+      "The tracking system was developed by Cobwebs Technologies and is currently sold by Penlink following their merger."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://thehackernews.com/2026/04/citizen-lab-law-enforcement-used-webloc.html",
   "author": "info@thehackernews.com (The Hacker News)"

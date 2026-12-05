@@ -12,7 +12,13 @@
       "Analyze how this Tech shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor News Era for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "Dutch regulators approved Tesla's supervised Full Self-Driving system after testing it for over a year and a half.",
+      "This decision makes the Netherlands the first European country to authorize the use of FSD on public roads.",
+      "The approval could potentially lead to wider adoption of the driver assistance technology throughout the European Union."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://www.theverge.com/transportation/910717/netherlands-tesla-supervised-full-self-driving",
   "author": "News Era Team"

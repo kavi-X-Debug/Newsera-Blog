@@ -12,7 +12,12 @@
       "Analyze how this Political News shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor News Era for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "Wisconsin Governor Tony Evers vetoed a bill that would have required residents to verify their age to access pornography websites.",
+      "He stated in a letter that the legislation placed an intrusive burden on adults attempting to view protected materials."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://www.theverge.com/policy/907761/wisconsin-governor-porn-age-verification-vetoed",
   "author": "News Era Team"

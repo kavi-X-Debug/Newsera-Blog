@@ -12,7 +12,12 @@
       "Analyze how this Cybersecurity shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor News Era for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "The Drift Protocol stated that its recent cryptocurrency theft exceeding $280 million stemmed from a carefully planned, long-term operation.",
+      "Investigators revealed that the attackers established a working operational presence within the Drift ecosystem over a period of six months."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://www.bleepingcomputer.com/news/security/drift-280m-crypto-theft-linked-to-6-month-in-person-operation/",
   "author": "Bill Toulas"

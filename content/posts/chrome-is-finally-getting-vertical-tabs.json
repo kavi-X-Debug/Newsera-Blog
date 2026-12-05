@@ -12,7 +12,12 @@
       "Analyze how this Tech shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor News Era for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "Google Chrome introduced vertical tabs in its latest update.",
+      "The new feature aims to help users manage cluttered browsing alongside a cleaner Reading Mode."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://techcrunch.com/2026/04/07/chrome-is-finally-getting-vertical-tabs/",
   "author": "Sarah Perez"

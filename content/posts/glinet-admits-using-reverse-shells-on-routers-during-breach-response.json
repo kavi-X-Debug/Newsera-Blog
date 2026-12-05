@@ -1,0 +1,24 @@
+{
+  "title": "GL.iNet admits using reverse shells on routers during breach response",
+  "slug": "glinet-admits-using-reverse-shells-on-routers-during-breach-response",
+  "date": "2026-12-05T15:05:15.000Z",
+  "description": "GL.iNet has confirmed it initiated reverse-shell connections to customer routers while responding to a November security breach, using an IP address security re",
+  "category": "Cybersecurity",
+  "image": "https://www.bleepstatic.com/content/hl-images/2026/11/22/routers-kvms.jpg",
+  "content": {
+    "summary": "GL.iNet has confirmed it initiated reverse-shell connections to customer routers while responding to a November security breach, using an IP address security researchers had previously flagged as suspicious. [...]...",
+    "impact": "The implications of this cybersecurity update are significant for digital infrastructure in Tier-1 nations. Experts suggest that such developments could influence both consumer behavior and enterprise-level security protocols in the US, UK, CA, and AU markets.",
+    "takeaways": [
+      "Analyze how this Cybersecurity shift affects your current digital setup.",
+      "Stay proactive by implementing recommended security patches or software updates.",
+      "Monitor News Era for further developments on this story."
+    ],
+    "keyPoints": [
+      "Router manufacturer GL.iNet acknowledged opening reverse-shell connections to customer devices during its response to a security breach in November.",
+      "The company utilized an IP address for these connections that had earlier been flagged as suspicious by security researchers."
+    ],
+    "keyPointsBy": "gemini"
+  },
+  "link": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
+  "author": "Lawrence Abrams"
+}

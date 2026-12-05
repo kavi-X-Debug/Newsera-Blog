@@ -12,7 +12,12 @@
       "Analyze how this Cybersecurity shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor News Era for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "A suspect was arrested for allegedly throwing a molotov cocktail at the residence of OpenAI CEO Sam Altman.",
+      "The attacker also reportedly made threats outside the headquarters of the artificial intelligence startup."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://www.wired.com/story/sam-altman-home-attack-openai-san-franisco-office-threat/",
   "author": "Maxwell Zeff"

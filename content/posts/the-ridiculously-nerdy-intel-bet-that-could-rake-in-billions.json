@@ -12,7 +12,12 @@
       "Analyze how this Tech shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor News Era for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "Advanced chip packaging has become a central focus during the current artificial intelligence boom.",
+      "Intel is making a major commitment to this emerging packaging technology."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://www.wired.com/story/why-chip-packaging-could-decide-the-next-phase-of-the-ai-boom/",
   "author": "Lauren Goode"

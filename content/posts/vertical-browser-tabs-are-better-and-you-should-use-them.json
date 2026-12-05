@@ -12,7 +12,12 @@
       "Analyze how this Tech shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor News Era for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "Google Chrome is introducing new features including a reading mode and vertical tabs.",
+      "Users can access vertical tabs by right-clicking the tab bar and selecting the new sidebar option."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://www.theverge.com/tech/907998/google-chrome-vertical-tabs",
   "author": "News Era Team"

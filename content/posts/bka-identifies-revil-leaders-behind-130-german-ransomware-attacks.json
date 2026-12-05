@@ -12,7 +12,12 @@
       "Analyze how this Cybersecurity shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor News Era for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "Germany's Federal Criminal Police Office revealed the true identity of key leaders behind the REvil ransomware operation.",
+      "The identified threat actor operated under the alias UNKN and advertised the ransomware on a cybercrime forum."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://thehackernews.com/2026/04/bka-identifies-revil-leaders-behind-130.html",
   "author": "info@thehackernews.com (The Hacker News)"

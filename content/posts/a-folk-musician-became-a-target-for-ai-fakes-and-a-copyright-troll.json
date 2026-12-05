@@ -12,7 +12,12 @@
       "Analyze how this Tech shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor News Era for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "Folk artist Murphy Campbell discovered unauthorized AI-generated versions of her songs uploaded to her Spotify profile.",
+      "The tracks appeared to be created from performances she previously posted on YouTube."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://www.theverge.com/entertainment/907111/murphy-campbell-folk-music-ai-copyright",
   "author": "News Era Team"

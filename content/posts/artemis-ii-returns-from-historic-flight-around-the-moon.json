@@ -12,7 +12,12 @@
       "Analyze how this Tech shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor News Era for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "The astronauts of Artemis II have safely returned home after a historic flight around the moon.",
+      "The crew traveled a greater distance from Earth than any humans before them."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://www.wired.com/story/artemis-ii-returns-from-historic-flight-around-the-moon/",
   "author": "Jay Bennett"
