@@ -12,7 +12,12 @@
       "Analyze how this Science & Technology News shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor News Era for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "Bluetti introduced the Sora 500, a portable solar panel capable of generating over 500W.",
+      "The device utilizes new N-Type technology to provide high power output relative to its compact size."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://www.theverge.com/reviews/899289/bluetti-sora-500-review-portable-solar-panel",
   "author": "News Era Team"

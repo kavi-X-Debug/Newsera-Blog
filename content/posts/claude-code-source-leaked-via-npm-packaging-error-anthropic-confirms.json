@@ -12,7 +12,12 @@
       "Analyze how this Cybersecurity shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor News Era for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "Anthropic confirmed that internal code for Claude Code was accidentally released because of a human packaging error.",
+      "A company spokesperson stated that no sensitive customer data or credentials were exposed during the incident."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://thehackernews.com/2026/04/claude-code-tleaked-via-npm-packaging.html",
   "author": "info@thehackernews.com (The Hacker News)"

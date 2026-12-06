@@ -12,7 +12,11 @@
       "Analyze how this Tech shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor News Era for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "Sony temporarily stopped accepting orders for most of its CFexpress and SD memory card lines due to shortages."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://www.theverge.com/tech/902828/sony-sd-cfexpress-memory-card-shortage",
   "author": "News Era Team"

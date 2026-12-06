@@ -12,7 +12,12 @@
       "Analyze how this Cybersecurity shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor News Era for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "Google attributed the supply chain attack on the Axios npm package to a North Korean threat group known as UNC1069.",
+      "The Google Threat Intelligence Group stated that the threat actor is financially motivated."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://thehackernews.com/2026/04/google-attributes-axios-npm-supply.html",
   "author": "info@thehackernews.com (The Hacker News)"

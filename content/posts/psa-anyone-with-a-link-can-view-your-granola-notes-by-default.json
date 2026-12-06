@@ -12,7 +12,13 @@
       "Analyze how this Tech shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor News Era for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "Users of the AI note-taking app Granola are facing privacy concerns regarding default settings.",
+      "Notes created in the application are viewable by anyone possessing the link.",
+      "The platform also uses user notes for internal artificial intelligence training unless individuals explicitly opt out."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://www.theverge.com/ai-artificial-intelligence/906253/granola-note-links-ai-training-psa",
   "author": "News Era Team"

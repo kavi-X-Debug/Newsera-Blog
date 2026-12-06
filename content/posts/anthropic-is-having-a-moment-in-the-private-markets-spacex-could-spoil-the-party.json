@@ -12,7 +12,11 @@
       "Analyze how this Business / Economic News shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor News Era for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "Anthropic has become the most active trade in the private secondary market, according to Rainmaker Securities president Glen Anderson. Meanwhile, OpenAI is losing ground, and an upcoming IPO from SpaceX could reshape the entire market landscape."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://techcrunch.com/2026/04/03/anthropic-is-having-a-moment-in-the-private-markets-spacex-could-spoil-the-party/",
   "author": "Connie Loizos"

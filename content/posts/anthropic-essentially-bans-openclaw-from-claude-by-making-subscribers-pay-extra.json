@@ -12,7 +12,12 @@
       "Analyze how this Political News shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor News Era for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "Anthropic announced a policy change preventing users from applying their Claude subscription limits to third-party harnesses like OpenClaw.",
+      "Starting April fourth, subscribers wishing to use OpenClaw with Claude must use a separate pay-as-you-go billing option."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://www.theverge.com/ai-artificial-intelligence/907074/anthropic-openclaw-claude-subscription-ban",
   "author": "News Era Team"

@@ -12,7 +12,11 @@
       "Analyze how this Political News shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor News Era for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "A recent policy change at the NeurIPS artificial intelligence research conference drew heavy criticism from Chinese researchers and was quickly reversed."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://www.wired.com/story/made-in-china-ai-research-is-starting-to-split-along-geopolitical-lines/",
   "author": "Will Knight, Zeyi Yang"

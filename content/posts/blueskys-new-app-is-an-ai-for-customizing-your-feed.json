@@ -12,7 +12,13 @@
       "Analyze how this Tech shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor News Era for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "Bluesky developers unveiled Attie, an AI assistant powered by Anthropic's Claude that builds custom algorithms.",
+      "The app uses natural language to let users create personalized feeds based on specific topics.",
+      "Developers plan to eventually integrate these custom feeds into Bluesky and other atproto applications."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://www.theverge.com/ai-artificial-intelligence/903190/bluesky-attie-ai-custom-feeds",
   "author": "News Era Team"

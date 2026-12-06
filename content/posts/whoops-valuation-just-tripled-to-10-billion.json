@@ -12,7 +12,12 @@
       "Analyze how this Business / Economic News shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor News Era for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "Fitness tracking company Whoop raised a 575 million dollar Series G funding round.",
+      "The new investment from notable figures like Cristiano Ronaldo and LeBron James tripled the startup valuation to 10 billion dollars."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://techcrunch.com/2026/03/31/whoop-valuation-10b-series-g-fundraise/",
   "author": "Connie Loizos"

@@ -12,7 +12,12 @@
       "Analyze how this Cybersecurity shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor News Era for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "Security watchdog Shadowserver discovered over 14,000 F5 BIG-IP APM instances exposed online.",
+      "The exposure comes amid ongoing attacks that exploit a critical remote code execution vulnerability."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://www.bleepingcomputer.com/news/security/over-14-000-f5-big-ip-apm-instances-still-exposed-to-rce-attacks/",
   "author": "Sergiu Gatlan"

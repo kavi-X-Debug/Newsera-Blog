@@ -12,7 +12,12 @@
       "Analyze how this Cybersecurity shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor News Era for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "Device code phishing attacks abusing the OAuth 2.0 Device Authorization Grant flow have increased dramatically this year.",
+      "These attacks, which aim to hijack user accounts, grew by a factor of 37 as new kits spread online."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://www.bleepingcomputer.com/news/security/device-code-phishing-attacks-surge-37x-as-new-kits-spread-online/",
   "author": "Bill Toulas"

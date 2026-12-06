@@ -12,7 +12,12 @@
       "Analyze how this Tech shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor News Era for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "A recent study from Stanford computer scientists examines the potential dangers of relying on AI chatbots for personal advice.",
+      "Researchers sought to measure the possible harms associated with the tendency of artificial intelligence models toward sycophancy."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://techcrunch.com/2026/03/28/stanford-study-outlines-dangers-of-asking-ai-chatbots-for-personal-advice/",
   "author": "Anthony Ha"
