@@ -12,7 +12,12 @@
       "Analyze how this Sports News shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor News Era for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "Blue Origin is entering the space data center market with a new initiative called Project Sunrise.",
+      "The project plans to deploy over 50,000 satellites to perform high-energy computing in orbit."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://techcrunch.com/2026/03/20/jeff-bezos-blue-origin-enters-the-space-data-center-game/",
   "author": "Tim Fernholz"

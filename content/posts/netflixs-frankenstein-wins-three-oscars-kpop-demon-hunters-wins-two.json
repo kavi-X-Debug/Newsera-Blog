@@ -12,7 +12,13 @@
       "Analyze how this Tech shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor News Era for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "Netflix received three Oscars for Frankenstein and two for KPop Demon Hunters.",
+      "Frankenstein won awards in production design, costume design, and makeup and hairstyling.",
+      "KPop Demon Hunters secured victories for best animated feature and best original song."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://techcrunch.com/2026/03/15/netflixs-frankenstein-wins-three-oscars-kpop-demon-hunters-wins-two/",
   "author": "Anthony Ha"

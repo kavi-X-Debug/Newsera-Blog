@@ -12,7 +12,12 @@
       "Analyze how this Tech shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor News Era for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "Meta is discontinuing its virtual reality social platform Horizon Worlds in June.",
+      "The shutdown forms part of the company's broader efforts to streamline its business operations."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://www.wired.com/story/meta-is-shutting-down-horizon-worlds-on-meta-quest/",
   "author": "Boone Ashworth"

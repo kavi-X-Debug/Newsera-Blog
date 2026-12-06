@@ -12,7 +12,11 @@
       "Analyze how this Tech shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor News Era for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "Google is shifting its approach for obtaining clean energy to power its operations and data centers according to recent agreements."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://techcrunch.com/2026/03/17/googles-data-center-power-playbook-comes-into-focus/",
   "author": "Tim De Chant"

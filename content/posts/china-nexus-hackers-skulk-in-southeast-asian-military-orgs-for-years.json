@@ -12,7 +12,11 @@
       "Analyze how this Cybersecurity shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor News Era for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "Researchers discovered a cyberespionage campaign targeting regional organizations with novel backdoors and evasion techniques to maintain persistent access."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://www.darkreading.com/threat-intelligence/china-nexus-hackers-southeast-asian-military-orgs",
   "author": "Rob Wright"

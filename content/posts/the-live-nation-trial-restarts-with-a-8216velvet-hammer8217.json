@@ -12,7 +12,13 @@
       "Analyze how this Tech shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor News Era for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "The antitrust trial involving Live Nation resumed smoothly on Monday with state attorneys leading the case.",
+      "States had previously requested a mistrial due to concerns about taking over the case and potential jury prejudice.",
+      "Judge Arun Subramanian appeared likely to deny the mistrial request before the states decided to retain the Justice Department's expert witness."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://www.theverge.com/policy/895778/live-nation-ticketmaster-states-trial-continues",
   "author": "News Era Team"

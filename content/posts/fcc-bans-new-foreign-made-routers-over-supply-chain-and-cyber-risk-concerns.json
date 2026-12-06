@@ -12,7 +12,12 @@
       "Analyze how this Cybersecurity shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor News Era for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "The U.S. Federal Communications Commission banned the import of new foreign-made consumer routers to address cyber and national security risks.",
+      "FCC Chairman Brendan Carr stated that the measure aims to protect Americans and vital communications networks."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://thehackernews.com/2026/03/fcc-bans-new-foreign-made-routers-over.html",
   "author": "info@thehackernews.com (The Hacker News)"

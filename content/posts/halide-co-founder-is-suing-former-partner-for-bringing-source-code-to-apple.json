@@ -12,7 +12,12 @@
       "Analyze how this Tech shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor News Era for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "A co-founder of the Halide app developer Lux Optics is suing his former partner for allegedly bringing source code to Apple.",
+      "Apple previously attempted to acquire the developer before ultimately hiring co-founder Sebastiaan de With in January."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://www.theverge.com/business/898687/halide-lawsuit-co-founder-apple",
   "author": "News Era Team"

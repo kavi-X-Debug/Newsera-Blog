@@ -12,7 +12,12 @@
       "Analyze how this Tech shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor News Era for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "Warner Bros. released the first full trailer for the upcoming film Dune: Part Three.",
+      "The new footage highlights key characters as the story of Paul Atreides comes to an end."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://www.theverge.com/entertainment/896111/dune-part-three-trailer-release-date",
   "author": "News Era Team"

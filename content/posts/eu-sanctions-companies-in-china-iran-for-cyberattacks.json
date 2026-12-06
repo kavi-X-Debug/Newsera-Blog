@@ -12,7 +12,13 @@
       "Analyze how this Cybersecurity shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor News Era for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "The European Union sanctioned companies in China and Iran for cyberattacks.",
+      "These entities and individuals are prohibited from entering or doing business in the European Union.",
+      "The targeted firms and principals had already faced sanctions from the United States and the United Kingdom."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://www.darkreading.com/threat-intelligence/eu-sanctions-companies-china-iran-cyberattacks",
   "author": "Nate Nelson"

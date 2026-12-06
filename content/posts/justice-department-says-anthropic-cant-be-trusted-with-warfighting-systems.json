@@ -12,7 +12,12 @@
       "Analyze how this Political News shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor News Era for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "The Justice Department stated that Anthropic cannot be trusted with warfighting systems.",
+      "The government defended its decision to penalize the company for attempting to restrict military uses of its Claude AI models."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://www.wired.com/story/department-of-defense-responds-to-anthropic-lawsuit/",
   "author": "Paresh Dave"

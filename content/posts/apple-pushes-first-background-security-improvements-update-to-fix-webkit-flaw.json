@@ -12,7 +12,11 @@
       "Analyze how this Tech shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor News Era for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "Apple has released its first Background Security Improvements update for iPhones, iPads, and Macs. The update addresses a WebKit vulnerability tracked as CVE-2026-20643 without needing a full operating system upgrade."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://www.bleepingcomputer.com/news/security/apple-pushes-first-background-security-improvements-update-to-fix-webkit-flaw/",
   "author": "Lawrence Abrams"

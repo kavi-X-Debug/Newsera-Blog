@@ -12,7 +12,11 @@
       "Analyze how this Science & Technology News shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor News Era for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "The piece presents a curated list of tech deals from an Amazon sale after checking price histories."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://www.wired.com/story/amazon-spring-sale-2026/",
   "author": "Louryn Strampe"

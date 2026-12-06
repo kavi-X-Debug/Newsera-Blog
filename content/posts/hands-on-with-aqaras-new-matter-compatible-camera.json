@@ -12,7 +12,13 @@
       "Analyze how this Cybersecurity shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor News Era for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "Aqara launched the Camera Hub G350, which is the first indoor security camera to support the Matter standard.",
+      "The device features pan-and-tilt functionality and supports up to 4K video resolution.",
+      "Matter functionality is currently limited to Samsung SmartThings and only supports live streaming after multiple firmware updates."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://www.theverge.com/tech/895326/aqara-g350-matter-camera-samsung-smartthings-hands-on-review",
   "author": "News Era Team"

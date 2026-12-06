@@ -12,7 +12,12 @@
       "Analyze how this Tech shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor News Era for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "Multiverse Computing released an app and an API to provide wider access to its compressed artificial intelligence models.",
+      "The company has previously compressed models from major artificial intelligence developers like OpenAI, Meta, DeepSeek, and Mistral AI."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://techcrunch.com/2026/03/19/multiverse-computing-pushes-its-compressed-ai-models-into-the-mainstream/",
   "author": "Anna Heim"

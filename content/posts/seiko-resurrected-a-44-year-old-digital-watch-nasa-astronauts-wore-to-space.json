@@ -12,7 +12,12 @@
       "Analyze how this Science & Technology News shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor News Era for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "Seiko has brought back the Rotocall digital watch that was previously worn by NASA astronauts including Sally Ride until 2002.",
+      "The rereleased timepiece retains the basic LCD display and core functions of the original 1982 model while featuring a slightly updated design."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://www.theverge.com/tech/900428/seiko-rotocall-digital-watch-retro-nasa-astronauts",
   "author": "News Era Team"

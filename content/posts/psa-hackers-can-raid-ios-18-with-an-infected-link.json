@@ -12,7 +12,12 @@
       "Analyze how this Cybersecurity shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor News Era for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "Security researchers revealed details about a new hacking tool called DarkSword that targets specific versions of iOS 18.",
+      "The exploit allows attackers to gather personal data from iPhones when users visit malicious links."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://www.theverge.com/tech/896841/iphone-ios-18-attack-darksword",
   "author": "News Era Team"

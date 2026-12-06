@@ -12,7 +12,12 @@
       "Analyze how this Tech shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor News Era for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "Amazon is increasing the price of its ad-free Prime Video plan in the United States.",
+      "The commercial-free tier will cost more per month and introduce new features starting in April."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://www.theverge.com/tech/894466/amazon-prime-video-ultra-ad-free-price-hike",
   "author": "News Era Team"
