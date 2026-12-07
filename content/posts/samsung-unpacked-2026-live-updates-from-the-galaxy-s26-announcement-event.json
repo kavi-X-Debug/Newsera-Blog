@@ -12,7 +12,12 @@
       "Analyze how this Tech shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor News Era for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "Samsung is hosting an Unpacked event in San Francisco to announce the new Galaxy S26 smartphone lineup.",
+      "The upcoming phones are expected to feature viewing angle privacy displays, Qi2 charging support, and various artificial intelligence editing tools."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://www.theverge.com/tech/883932/samsung-unpacked-2026-live-updates-galaxy-s26-announcement",
   "author": "News Era Team"

@@ -12,7 +12,12 @@
       "Analyze how this Tech shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor News Era for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "NASA postponed the Artemis II lunar mission due to a helium flow failure in the SLS rocket.",
+      "The launch has been pushed back from March 6 and is now aimed for April."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://www.wired.com/story/nasa-delays-artemis-ii-launch-again/",
   "author": "Javier Carbajal, Jorge Garay"

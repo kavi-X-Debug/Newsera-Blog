@@ -12,7 +12,12 @@
       "Analyze how this Tech shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor News Era for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "Google and OpenAI employees expressed support for Anthropic in an open letter regarding its stance on Pentagon contracts.",
+      "Anthropic maintains a partnership with the Pentagon while restricting its technology from mass domestic surveillance and fully autonomous weapons."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://techcrunch.com/2026/02/27/employees-at-google-and-openai-support-anthropics-pentagon-stand-in-open-letter/",
   "author": "Amanda Silberling"

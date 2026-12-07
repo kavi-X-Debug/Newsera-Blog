@@ -12,7 +12,13 @@
       "Analyze how this Tech shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor News Era for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "Microsoft issued the optional KB5077241 cumulative update for Windows 11.",
+      "The release features twenty-nine changes, such as BitLocker enhancements and a network speed test tool.",
+      "It also introduces native System Monitor functionality."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://www.bleepingcomputer.com/news/microsoft/windows-11-kb5077241-update-improves-bitlocker-adds-sysmon-tool/",
   "author": "Sergiu Gatlan"

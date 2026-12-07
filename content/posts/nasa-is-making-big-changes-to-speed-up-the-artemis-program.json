@@ -12,7 +12,11 @@
       "Analyze how this Tech shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor News Era for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "NASA administrator Jared Isaacman plans to implement a new approach to address missteps in the Artemis program."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://www.wired.com/story/nasa-is-making-big-changes-to-speed-up-the-artemis-program/",
   "author": "Eric Berger, Ars Technica"

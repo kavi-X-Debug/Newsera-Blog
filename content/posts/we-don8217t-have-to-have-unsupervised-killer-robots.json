@@ -12,7 +12,12 @@
       "Analyze how this Political News shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor News Era for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "The Pentagon faces a deadline with Anthropic regarding military access to its technology for mass surveillance and autonomous weapons.",
+      "Tech workers across the industry are questioning the future of their companies' government and military contracts amid these negotiations."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://www.theverge.com/ai-artificial-intelligence/885963/anthropic-dod-pentagon-tech-workers-ai-labs-react",
   "author": "News Era Team"

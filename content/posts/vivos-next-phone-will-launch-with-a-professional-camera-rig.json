@@ -12,7 +12,13 @@
       "Analyze how this Tech shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor News Era for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "Vivo revealed its upcoming X300 Ultra flagship smartphone alongside a professional camera cage and telephoto extender lens.",
+      "The company confirmed the new device will feature a 200-megapixel telephoto camera.",
+      "Vivo announced that the X300 Ultra will be the first Ultra model to go on sale outside of China."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://www.theverge.com/gadgets/887250/vivo-x300-ultra-global-launch-telephoto-camera-cage",
   "author": "News Era Team"

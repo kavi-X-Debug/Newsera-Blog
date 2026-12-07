@@ -12,7 +12,12 @@
       "Analyze how this Tech shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor News Era for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "Arturia released FX Collection 6, adding two new plugins named EFX Ambient and Pitch Shifter-910.",
+      "The updated suite now includes a lower-priced Intro version featuring six basic effects for ninety-nine dollars."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://www.theverge.com/tech/882852/arturia-fx-collection-6",
   "author": "News Era Team"

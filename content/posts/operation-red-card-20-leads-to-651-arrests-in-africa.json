@@ -12,7 +12,12 @@
       "Analyze how this Cybersecurity shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor News Era for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "African law enforcement agencies collaborated with Interpol and cybersecurity companies in an operation against cybercrime groups.",
+      "The international effort recovered more than 4.3 million US dollars."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://www.darkreading.com/cybersecurity-operations/operation-red-card-2-0-leads-to-651-arrests-in-africa",
   "author": "Robert Lemos"

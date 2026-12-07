@@ -12,7 +12,12 @@
       "Analyze how this Science & Technology News shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor News Era for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "Lego introduced the new Smart Brick, which features a miniature computer, microphone, and NFC technology.",
+      "Eight new Star Wars-themed sets supporting the Smart Brick are now available, with some including the brick and others being compatible."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://www.theverge.com/gadgets/886014/lego-smart-brick-star-wars-set-price-availability-release-date-buy",
   "author": "News Era Team"

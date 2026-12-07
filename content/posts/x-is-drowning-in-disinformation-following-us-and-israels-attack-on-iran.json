@@ -12,7 +12,12 @@
       "Analyze how this Cybersecurity shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor News Era for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "Following an attack on Iran, platform X experienced a flood of misleading posts concerning the scale and locations of the event.",
+      "An analysis of hundreds of posts on X revealed the spread of false claims regarding the recent military strikes."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://www.wired.com/story/x-is-drowning-in-disinformation-following-us-and-israels-attack-on-iran/",
   "author": "David Gilbert"

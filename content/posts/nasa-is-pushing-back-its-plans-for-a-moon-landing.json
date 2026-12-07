@@ -12,7 +12,12 @@
       "Analyze how this Tech shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor News Era for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "NASA has delayed its planned Moon landing until the Artemis IV mission in 2028.",
+      "The upcoming Artemis III mission in 2027 will now serve as a test flight rather than a landing attempt."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://www.theverge.com/science/886656/nasa-artemis-moon-landing-delayed-2028",
   "author": "News Era Team"

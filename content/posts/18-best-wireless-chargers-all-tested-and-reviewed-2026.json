@@ -12,7 +12,11 @@
       "Analyze how this Tech shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor News Era for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "This article provides a reviewed list of wireless chargers that have been tested to help users power their devices without cables."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://www.wired.com/gallery/best-wireless-chargers/",
   "author": "Simon Hill, Julian Chokkattu"

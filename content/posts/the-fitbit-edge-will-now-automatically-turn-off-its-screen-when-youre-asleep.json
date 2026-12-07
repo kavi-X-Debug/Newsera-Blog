@@ -1,0 +1,25 @@
+{
+  "title": "The Fitbit Edge will now automatically turn off its screen when you’re asleep",
+  "slug": "the-fitbit-edge-will-now-automatically-turn-off-its-screen-when-youre-asleep",
+  "date": "2026-12-07T21:06:34.000Z",
+  "description": "The Fitbit Edge will now turn off its display when it detects you're asleep, disabling calls, notifications, and its tilt-to-wake feature automatically. \"Auto b",
+  "category": "Tech",
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/268783_Fitbit_edge_AKrales_0052.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+  "content": {
+    "summary": "The Fitbit Edge will now turn off its display when it detects you're asleep, disabling calls, notifications, and its tilt-to-wake feature automatically. \"Auto bedtime mode\" first appeared with the Pixel Watch 3 and will allow you to doze off without creating a dedicated sleep schedule or adjusting any settings. This feature is rolling out as part of Google's first major update for the Fitbit Edge, a lightweight fitness tracker that launched in October for $180. Auto bedtime mode will keep your alarms active while you're asleep, and it will also turn off as soon as you dismiss an alarm or wake up. The update includes several other features … Read the full story at The Verge....",
+    "impact": "The implications of this tech update are significant for digital infrastructure in Tier-1 nations. Experts suggest that such developments could influence both consumer behavior and enterprise-level security protocols in the US, UK, CA, and AU markets.",
+    "takeaways": [
+      "Analyze how this Tech shift affects your current digital setup.",
+      "Stay proactive by implementing recommended security patches or software updates.",
+      "Monitor News Era for further developments on this story."
+    ],
+    "keyPoints": [
+      "Google is rolling out an auto bedtime mode for the Fitbit Edge device.",
+      "The new feature automatically disables the screen, tilt-to-wake, calls, and notifications upon detecting sleep.",
+      "Alarms remain active and the display reactivates when users wake up or dismiss an alarm."
+    ],
+    "keyPointsBy": "gemini"
+  },
+  "link": "https://www.theverge.com/gadgets/1051572/fitbit-edge-auto-bedtime-mode-update",
+  "author": "News Era Team"
+}

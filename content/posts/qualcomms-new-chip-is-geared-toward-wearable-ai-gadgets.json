@@ -12,7 +12,13 @@
       "Analyze how this Tech shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor News Era for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "Qualcomm announced its new Snapdragon Wear Elite chip designed for artificial intelligence gadgets.",
+      "The company positions this processor as a wrist plus chip to exist alongside the previous W5 Plus.",
+      "Manufacturers can use the new hardware to build AI wearables like pendants, pins, and display-free smart glasses."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://www.theverge.com/tech/886434/qualcomm-snapdragon-wear-elite-wearables",
   "author": "News Era Team"

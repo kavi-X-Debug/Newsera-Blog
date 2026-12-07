@@ -12,7 +12,13 @@
       "Analyze how this Science & Technology News shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor News Era for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "Motorola shared details about its upcoming Razr Fold device, indicating it will be a premium option rather than a budget alternative.",
+      "The new foldable phone will cost €1,999 with the Moto Pen Ultra and launch first in Europe before arriving in North America.",
+      "It features a 6,000mAh silicon-carbon battery, marking a first for foldables sold in North America."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://www.theverge.com/tech/887249/motorola-razr-fold-specs-camera-silicon-carbon-battery",
   "author": "News Era Team"

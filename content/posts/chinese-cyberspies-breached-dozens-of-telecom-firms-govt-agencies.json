@@ -12,7 +12,12 @@
       "Analyze how this Cybersecurity shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor News Era for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "Security researchers and partners disrupted a global cyber espionage campaign linked to a suspected Chinese threat actor.",
+      "The attackers targeted telecom and government networks while using SaaS API calls to hide their malicious traffic."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://www.bleepingcomputer.com/news/security/chinese-cyberspies-breached-dozens-of-telecom-firms-govt-agencies/",
   "author": "Bill Toulas"

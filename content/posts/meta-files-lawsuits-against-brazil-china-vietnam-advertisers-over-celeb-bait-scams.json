@@ -12,7 +12,12 @@
       "Analyze how this Tech shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor News Era for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "Meta has filed lawsuits against advertisers in Brazil, China, and Vietnam to combat deceptive celebrity-bait scams on its platforms.",
+      "The company also suspended payment methods, disabled related accounts, and blocked website domain names tied to the fraudulent activity."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://thehackernews.com/2026/02/meta-files-lawsuits-against-brazil.html",
   "author": "info@thehackernews.com (The Hacker News)"

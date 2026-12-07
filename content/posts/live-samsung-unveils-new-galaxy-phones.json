@@ -12,7 +12,12 @@
       "Analyze how this Tech shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor News Era for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "Samsung hosts an event in San Francisco to introduce its new Galaxy S26 series phones and potential accessories.",
+      "Observers are watching to see if component costs or new artificial intelligence features will influence the devices."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://www.theverge.com/tech/881355/live-blog-samsung-galaxy-unpacked-2026",
   "author": "News Era Team"

@@ -12,7 +12,12 @@
       "Analyze how this Tech shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor News Era for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "A thought experiment concerning the effects of artificial intelligence caused stock prices to drop earlier in the week.",
+      "This market volatility is expected to continue occurring in the future."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://www.wired.com/story/wall-street-has-ai-psychosis/",
   "author": "Steven Levy"
