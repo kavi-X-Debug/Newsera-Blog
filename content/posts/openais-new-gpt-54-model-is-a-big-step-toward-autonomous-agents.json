@@ -12,7 +12,12 @@
       "Analyze how this Tech shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor News Era for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "OpenAI introduced its new GPT-5.4 model, which combines improvements in reasoning, coding, and professional document handling.",
+      "The release features native computer use capabilities that allow the model to operate a computer and complete tasks across applications."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://www.theverge.com/ai-artificial-intelligence/889926/openai-gpt-5-4-model-release-ai-agents",
   "author": "News Era Team"

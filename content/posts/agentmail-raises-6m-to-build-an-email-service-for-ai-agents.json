@@ -12,7 +12,12 @@
       "Analyze how this Tech shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor News Era for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "AgentMail raised $6 million to develop an email service specifically for artificial intelligence agents.",
+      "The startup offers an API platform that equips AI agents with dedicated email inboxes supporting various communication features."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://techcrunch.com/2026/03/10/agentmail-raises-6m-to-build-an-email-service-for-ai-agents/",
   "author": "Ram Iyer"

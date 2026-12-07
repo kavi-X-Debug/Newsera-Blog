@@ -12,7 +12,12 @@
       "Analyze how this Cybersecurity shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor News Era for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "International law enforcement disrupted a service named SocksEscort that relied on hacked routers.",
+      "The service allegedly supported cybercriminals in launching ransomware and DDoS attacks alongside distributing illegal material."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://techcrunch.com/2026/03/12/law-enforcement-shuts-down-botnet-made-of-tens-of-thousands-of-hacked-routers/",
   "author": "Lorenzo Franceschi-Bicchierai"

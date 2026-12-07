@@ -12,7 +12,12 @@
       "Analyze how this Cybersecurity shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor News Era for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "Microsoft reports that threat actors are increasingly using artificial intelligence across all stages of their cyberattacks.",
+      "Bad actors leverage AI to speed up operations, scale malicious activities, and lower technical barriers."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://www.bleepingcomputer.com/news/security/microsoft-hackers-abusing-ai-at-every-stage-of-cyberattacks/",
   "author": "Lawrence Abrams"

@@ -12,7 +12,12 @@
       "Analyze how this Tech shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor News Era for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "Apple prevented users in the United States from downloading or updating Chinese market apps created by ByteDance.",
+      "The restrictions began following an announcement about a deal to transfer TikTok operations in the US."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://www.wired.com/story/bytedance-apps-are-no-longer-available-in-us-app-stores/",
   "author": "Zeyi Yang"

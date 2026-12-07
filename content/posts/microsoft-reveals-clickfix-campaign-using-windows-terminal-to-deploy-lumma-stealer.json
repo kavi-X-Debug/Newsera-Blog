@@ -12,7 +12,12 @@
       "Analyze how this Tech shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor News Era for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "Microsoft disclosed a widespread ClickFix social engineering campaign that uses the Windows Terminal app to deploy Lumma Stealer malware.",
+      "Observed in February 2026, the attack chain utilizes the terminal emulator program rather than directing users to paste commands into the Windows Run dialog."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://thehackernews.com/2026/03/microsoft-reveals-clickfix-campaign.html",
   "author": "info@thehackernews.com (The Hacker News)"

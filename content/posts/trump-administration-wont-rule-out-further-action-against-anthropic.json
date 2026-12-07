@@ -12,7 +12,12 @@
       "Analyze how this Tech shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor News Era for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "The White House is drafting an executive order directed at AI startup Anthropic.",
+      "This development follows previous actions by the administration against the company that are currently facing a legal test."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://www.wired.com/story/trump-administration-refuses-to-say-it-wont-take-further-action-against-anthropic/",
   "author": "Paresh Dave"

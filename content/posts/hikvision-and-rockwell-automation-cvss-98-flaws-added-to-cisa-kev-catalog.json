@@ -12,7 +12,12 @@
       "Analyze how this Cybersecurity shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor News Era for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "CISA added two critical security vulnerabilities affecting Hikvision and Rockwell Automation products to its Known Exploited Vulnerabilities catalog.",
+      "The agency noted that there is evidence of active exploitation for these flaws."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://thehackernews.com/2026/03/hikvision-and-rockwell-automation-cvss.html",
   "author": "info@thehackernews.com (The Hacker News)"

@@ -12,7 +12,11 @@
       "Analyze how this Cybersecurity shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor News Era for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "Security experts report that the March Patch Tuesday update from Microsoft contains little to cause panic."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://www.darkreading.com/application-security/microsoft-patches-83-cves-march-update",
   "author": "Jai Vijayan"

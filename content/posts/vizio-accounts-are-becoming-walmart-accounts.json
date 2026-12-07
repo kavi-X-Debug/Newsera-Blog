@@ -12,7 +12,13 @@
       "Analyze how this Tech shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor News Era for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "Following its acquisition of Vizio, Walmart is phasing out Vizio accounts and requiring users to sign in with Walmart accounts.",
+      "New Vizio television purchasers must either merge their existing Vizio account with a Walmart account or delete it.",
+      "Customers who delete their accounts have thirty days to request copies of their related data."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://www.theverge.com/gadgets/891056/vizio-accounts-are-becoming-walmart-accounts",
   "author": "News Era Team"
