@@ -12,7 +12,11 @@
       "Analyze how this Tech shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor News Era for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "The Fulu Foundation is offering a ten thousand dollar bounty to anyone who can prevent Ring cameras from sending data to Amazon without breaking the hardware."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://www.wired.com/story/a-10k-bounty-awaits-anyone-who-can-hack-ring-cameras-to-stop-sharing-data-with-amazon/",
   "author": "Boone Ashworth"

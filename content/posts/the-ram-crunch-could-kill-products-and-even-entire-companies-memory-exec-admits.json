@@ -12,7 +12,12 @@
       "Analyze how this Tech shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor News Era for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "A memory executive warns that ongoing RAM shortages could force companies to reduce product lines and potentially fail.",
+      "Phison CEO Pua Khein-Seng discussed the severity of the memory crunch during a recent television interview."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://www.theverge.com/tech/881062/ram-shortage-kill-products-companies-phison-ceo-interview",
   "author": "News Era Team"

@@ -12,7 +12,12 @@
       "Analyze how this Tech shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor News Era for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "Meta signed a multiyear agreement with Nvidia to expand its data center infrastructure with millions of new chips.",
+      "The partnership marks the first large-scale deployment of Nvidia Grace-only hardware for Meta."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://www.theverge.com/ai-artificial-intelligence/880513/nvidia-meta-ai-grace-vera-chips",
   "author": "News Era Team"

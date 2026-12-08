@@ -12,7 +12,13 @@
       "Analyze how this Tech shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor News Era for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "Apple released a new developer beta that introduces end-to-end encryption for Rich Communications Services messages.",
+      "The new feature is currently available for testing in the iOS and iPadOS 26.4 developer beta.",
+      "Apple plans to roll out this encryption feature to users in an upcoming software update."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://thehackernews.com/2026/02/apple-tests-end-to-end-encrypted-rcs.html",
   "author": "info@thehackernews.com (The Hacker News)"

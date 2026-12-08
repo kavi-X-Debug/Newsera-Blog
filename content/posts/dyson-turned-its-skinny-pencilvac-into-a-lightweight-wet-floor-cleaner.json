@@ -12,7 +12,13 @@
       "Analyze how this Tech shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor News Era for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "Dyson announced the PencilWash, a lightweight wet floor cleaner derived from its PencilVac design.",
+      "The new device features a water reservoir and scrubbing roller in its cleaning head instead of a dust bin.",
+      "It packs its battery and motor into a thin handle and weighs 4.9 pounds without liquid."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://www.theverge.com/tech/880594/dyson-pencilwash-wet-floor-cleaner-thin-battery-handle",
   "author": "News Era Team"

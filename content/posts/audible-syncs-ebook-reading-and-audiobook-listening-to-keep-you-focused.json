@@ -12,7 +12,12 @@
       "Analyze how this Tech shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor News Era for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "Audible launched an immersion reading feature that syncs ebook text with audiobook playback.",
+      "Users can access this capability by tapping a button within the app to highlight text as the audio progresses."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://www.theverge.com/entertainment/880719/audible-immersion-reading-read-and-listen",
   "author": "News Era Team"

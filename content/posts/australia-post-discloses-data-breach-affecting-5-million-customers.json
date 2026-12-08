@@ -1,0 +1,24 @@
+{
+  "title": "Australia Post discloses data breach affecting 5 million customers",
+  "slug": "australia-post-discloses-data-breach-affecting-5-million-customers",
+  "date": "2026-12-08T09:57:06.000Z",
+  "description": "Australia Post has disclosed a data breach after attackers stole the data of 5 million customers and 335,000 current and former employees. [...]",
+  "category": "Cybersecurity",
+  "image": "https://www.bleepstatic.com/content/hl-images/2026/12/08/Australia_Post.jpg",
+  "content": {
+    "summary": "Australia Post has disclosed a data breach after attackers stole the data of 5 million customers and 335,000 current and former employees. [...]...",
+    "impact": "The implications of this cybersecurity update are significant for digital infrastructure in Tier-1 nations. Experts suggest that such developments could influence both consumer behavior and enterprise-level security protocols in the US, UK, CA, and AU markets.",
+    "takeaways": [
+      "Analyze how this Cybersecurity shift affects your current digital setup.",
+      "Stay proactive by implementing recommended security patches or software updates.",
+      "Monitor News Era for further developments on this story."
+    ],
+    "keyPoints": [
+      "Australia Post revealed a data breach impacting millions of individuals.",
+      "Attackers compromised the information of 5 million customers and hundreds of thousands of employees."
+    ],
+    "keyPointsBy": "gemini"
+  },
+  "link": "https://www.bleepingcomputer.com/news/security/australia-post-discloses-data-breach-affecting-5-million-customers/",
+  "author": "Sergiu Gatlan"
+}

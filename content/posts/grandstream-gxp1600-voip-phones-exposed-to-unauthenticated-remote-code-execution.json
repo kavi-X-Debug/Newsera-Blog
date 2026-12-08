@@ -12,7 +12,13 @@
       "Analyze how this Cybersecurity shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor News Era for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "Researchers disclosed a critical security flaw affecting Grandstream GXP1600 series VoIP phones.",
+      "Tracked as CVE-2026-2329 with a CVSS score of 9.3, the vulnerability is an unauthenticated stack-based buffer overflow.",
+      "This flaw could allow attackers to execute remote code and seize control of susceptible devices."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://thehackernews.com/2026/02/grandstream-gxp1600-voip-phones-exposed.html",
   "author": "info@thehackernews.com (The Hacker News)"

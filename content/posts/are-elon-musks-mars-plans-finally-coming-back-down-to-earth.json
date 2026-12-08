@@ -12,7 +12,12 @@
       "Analyze how this Tech shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor News Era for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "Elon Musk has shifted his focus from human missions on Mars to building a city on the Moon.",
+      "The space science community has reacted with skepticism to this announcement due to past unrealistic timelines."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://www.theverge.com/science/880672/spacex-elon-musk-moon-mars-ipo-blue-origin",
   "author": "News Era Team"

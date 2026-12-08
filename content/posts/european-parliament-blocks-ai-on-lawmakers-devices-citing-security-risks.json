@@ -12,7 +12,12 @@
       "Analyze how this Political News shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor News Era for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "The European Parliament blocked built-in artificial intelligence tools on lawmakers government-issued devices.",
+      "Officials raised concerns that sensitive information could end up on American servers belonging to artificial intelligence companies."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://techcrunch.com/2026/02/17/european-parliament-blocks-ai-on-lawmakers-devices-citing-security-risks/",
   "author": "Zack Whittaker"

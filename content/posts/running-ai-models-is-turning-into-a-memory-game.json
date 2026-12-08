@@ -12,7 +12,11 @@
       "Analyze how this Tech shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor News Era for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "Memory is becoming an increasingly important element of artificial intelligence infrastructure costs alongside Nvidia and graphics processing units."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://techcrunch.com/2026/02/17/running-ai-models-is-turning-into-a-memory-game/",
   "author": "Russell Brandom"

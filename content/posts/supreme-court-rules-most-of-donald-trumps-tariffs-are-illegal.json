@@ -12,7 +12,12 @@
       "Analyze how this Political News shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor News Era for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "The Supreme Court ruled that most of Donald Trump's tariffs are illegal in a 6-3 decision.",
+      "The ruling overturned a key economic policy of the administration and could require billions in refunds."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://www.wired.com/story/supreme-court-trump-tariffs-ruling/",
   "author": "Zeyi Yang"

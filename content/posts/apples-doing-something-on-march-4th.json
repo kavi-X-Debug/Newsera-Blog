@@ -12,7 +12,12 @@
       "Analyze how this Tech shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor News Era for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "Apple is planning a special media event on March 4th across New York City, London, and Shanghai.",
+      "The invitations feature a multi-colored Apple logo, though official details about the announcements remain unreleased."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://www.theverge.com/tech/879671/apple-special-experience-event-march-2026",
   "author": "News Era Team"

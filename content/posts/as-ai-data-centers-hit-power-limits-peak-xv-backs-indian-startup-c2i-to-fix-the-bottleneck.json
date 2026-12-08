@@ -12,7 +12,12 @@
       "Analyze how this Tech shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor News Era for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "Peak XV is backing the Indian startup C2i as artificial intelligence data centers face power limits.",
+      "The startup secured 15 million dollars to test a grid-to-gpu method aimed at lowering power losses in these facilities."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://techcrunch.com/2026/02/15/as-ai-data-centers-hit-power-limits-peak-xv-backs-indian-startup-c2i-to-fix-the-bottleneck/",
   "author": "Jagmeet Singh"

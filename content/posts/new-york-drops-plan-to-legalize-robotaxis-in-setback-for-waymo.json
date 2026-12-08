@@ -12,7 +12,12 @@
       "Analyze how this Tech shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor News Era for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "New York Governor Kathy Hochul abandoned her proposal to legalize commercial robotaxis outside of New York City due to insufficient support from state lawmakers.",
+      "This decision creates a significant obstacle for Waymo and other autonomous vehicle companies that viewed the state as a major market opportunity."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://www.theverge.com/transportation/881354/new-york-drops-plan-to-legalize-robotaxis-waymo",
   "author": "News Era Team"

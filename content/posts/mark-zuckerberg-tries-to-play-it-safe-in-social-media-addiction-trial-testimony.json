@@ -12,7 +12,11 @@
       "Analyze how this Tech shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor News Era for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "Meta CEO Mark Zuckerberg relied on repetitive answers and buzzwords during a landmark trial in Los Angeles."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://www.wired.com/story/mark-zuckerberg-testifies-social-media-addiction-trial-meta/",
   "author": "Miles Klee"

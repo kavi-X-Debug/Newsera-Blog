@@ -12,7 +12,12 @@
       "Analyze how this Cybersecurity shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor News Era for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "Singapore and its four major telecommunications companies successfully defended against Chinese hackers after detecting a zero-day attack.",
+      "The country attributed its effective response to the strong collaboration between the government and private industry."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://www.darkreading.com/cyberattacks-data-breaches/singapore-major-telcos-fend-chinese-hackers",
   "author": "Robert Lemos, Contributing Writer"

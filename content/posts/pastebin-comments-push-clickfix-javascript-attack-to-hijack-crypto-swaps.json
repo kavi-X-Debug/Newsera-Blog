@@ -12,7 +12,12 @@
       "Analyze how this Cybersecurity shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor News Era for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "Threat actors are utilizing Pastebin comments to spread a new ClickFix attack that targets cryptocurrency users.",
+      "The attack tricks victims into running malicious browser JavaScript designed to hijack Bitcoin swaps and redirect funds."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://www.bleepingcomputer.com/news/security/pastebin-comments-push-clickfix-javascript-attack-to-hijack-crypto-swaps/",
   "author": "Lawrence Abrams"
