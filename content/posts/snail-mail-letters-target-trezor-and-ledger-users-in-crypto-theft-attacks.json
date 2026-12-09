@@ -12,7 +12,12 @@
       "Analyze how this Tech shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor News Era for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "Fraudsters are mailing physical letters disguised as communications from hardware wallet manufacturers Trezor and Ledger.",
+      "These deceptive mailings aim to trick cryptocurrency users into handing over their recovery phrases."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://www.bleepingcomputer.com/news/security/snail-mail-letters-target-trezor-and-ledger-users-in-crypto-theft-attacks/",
   "author": "Lawrence Abrams"

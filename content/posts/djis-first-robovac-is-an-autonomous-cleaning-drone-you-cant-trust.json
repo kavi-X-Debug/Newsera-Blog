@@ -12,7 +12,12 @@
       "Analyze how this Tech shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor News Era for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "DJI entered the robot vacuum market in Europe with its new flagship Romo P model.",
+      "The high-end cleaning device features a mopping capability and a self-cleaning base station."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://www.theverge.com/tech/877012/dji-romo-review-robot-vacuum-drone-mop",
   "author": "News Era Team"

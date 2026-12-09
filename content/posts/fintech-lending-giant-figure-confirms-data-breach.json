@@ -11,7 +11,13 @@
       "Analyze how this Cybersecurity shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor Newsera.blog for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "Fintech lending company Figure confirmed it suffered a data breach after hackers accessed an employee account.",
+      "The cyberattack resulted in the download of a limited number of files.",
+      "The hacking group ShinyHunters claimed responsibility for the incident."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://techcrunch.com/2026/02/13/fintech-lending-giant-figure-confirms-data-breach/",
   "author": "Lorenzo Franceschi-Bicchierai"

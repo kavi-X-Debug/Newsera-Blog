@@ -12,7 +12,13 @@
       "Analyze how this Tech shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor News Era for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "Several prominent artificial intelligence companies are experiencing significant departures of top personnel.",
+      "Half of the founding team at xAI has departed through resignations or restructuring.",
+      "OpenAI recently dissolved its mission alignment team and fired a policy executive."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://techcrunch.com/video/why-top-talent-is-walking-away-from-openai-and-xai/",
   "author": "Theresa Loconsolo"

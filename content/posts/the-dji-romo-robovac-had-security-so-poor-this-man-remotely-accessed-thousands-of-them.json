@@ -12,7 +12,12 @@
       "Analyze how this Tech shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor News Era for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "A researcher discovered severe security flaws in DJI Romo robot vacuums while trying to control his own device with a gamepad.",
+      "The vulnerability allowed him to remotely access thousands of vacuums worldwide, view live camera feeds, and generate room floor plans."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://www.theverge.com/tech/879088/dji-romo-hack-vulnerability-remote-control-camera-access-mqtt",
   "author": "News Era Team"

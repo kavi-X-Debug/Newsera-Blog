@@ -1,0 +1,23 @@
+{
+  "title": "Microsoft Closes 2026 With 1,300+ Patch Tuesday Fixes",
+  "slug": "microsoft-closes-2026-with-1300-patch-tuesday-fixes",
+  "date": "2026-12-08T22:35:06.000Z",
+  "description": "December's release included patches for two zero-days under active exploitation and a critical .Net flaw dubbed \"NemesIIS.\"",
+  "category": "Cybersecurity",
+  "image": null,
+  "content": {
+    "summary": "December's release included patches for two zero-days under active exploitation and a critical .Net flaw dubbed &quot;NemesIIS.&quot;...",
+    "impact": "The implications of this cybersecurity update are significant for digital infrastructure in Tier-1 nations. Experts suggest that such developments could influence both consumer behavior and enterprise-level security protocols in the US, UK, CA, and AU markets.",
+    "takeaways": [
+      "Analyze how this Cybersecurity shift affects your current digital setup.",
+      "Stay proactive by implementing recommended security patches or software updates.",
+      "Monitor News Era for further developments on this story."
+    ],
+    "keyPoints": [
+      "Microsoft released updates addressing two actively exploited zero-day vulnerabilities and a critical .Net flaw named NemesIIS in December."
+    ],
+    "keyPointsBy": "gemini"
+  },
+  "link": "https://www.darkreading.com/vulnerabilities-threats/microsoft-2026-1300-patch-tuesday-fixes",
+  "author": "Jai Vijayan"
+}

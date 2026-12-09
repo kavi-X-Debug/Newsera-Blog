@@ -12,7 +12,11 @@
       "Analyze how this Tech shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor Newsera.blog for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "This piece is a shopping and deals list for Sony products."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://www.wired.com/story/sony-promo-code/",
   "author": "Ryan Waniata"

@@ -11,7 +11,12 @@
       "Analyze how this Tech shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor Newsera.blog for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "OpenAI removed access to the GPT-4o model from its app on Friday.",
+      "Users worldwide who relied on the chatbot for companionship expressed sorrow over the loss."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://www.wired.com/story/openai-nuking-4o-model-china-chatgpt-fans-arent-ok/",
   "author": "Zeyi Yang"

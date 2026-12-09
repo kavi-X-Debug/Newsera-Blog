@@ -11,7 +11,11 @@
       "Analyze how this Tech shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor Newsera.blog for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "A backend flaw in web admin dashboards exposed thousands of online pharmacy orders for a major Indian pharmacy chain."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://techcrunch.com/2026/02/13/indias-major-pharmacy-chain-exposed-customer-data-and-internal-systems/",
   "author": "Jagmeet Singh"

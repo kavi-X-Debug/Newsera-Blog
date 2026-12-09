@@ -11,7 +11,11 @@
       "Analyze how this Tech shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor Newsera.blog for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "Airbnb plans to expand its integration of large language models across customer discovery, support, and engineering operations."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://techcrunch.com/2026/02/13/airbnb-plans-to-bake-in-ai-features-for-search-discovery-and-support/",
   "author": "Ivan Mehta"

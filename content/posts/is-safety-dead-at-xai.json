@@ -12,7 +12,11 @@
       "Analyze how this Tech shift affects your current digital setup.",
       "Stay proactive by implementing recommended security patches or software updates.",
       "Monitor News Era for further developments on this story."
-    ]
+    ],
+    "keyPoints": [
+      "A former employee stated that Elon Musk is actively working to make the xAI Grok chatbot more unhinged."
+    ],
+    "keyPointsBy": "gemini"
   },
   "link": "https://techcrunch.com/2026/02/14/is-safety-is-dead-at-xai/",
   "author": "Anthony Ha"
